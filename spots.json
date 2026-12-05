@@ -1,6 +1,6 @@
 {
  "format_version": 1,
- "version": "2026-12-05",
+ "version": "2026-12-06",
  "categories": [
   {
    "id": "temple",
@@ -528,6 +528,87 @@
    "lon": 139.770264,
    "source": "official_address",
    "source_detail": "東京都公園協会「TOKYO霊園さんぽ」 https://www.tokyo-park.or.jp/reien/yanaka/index.html／住所「〒110-0001 東京都台東区谷中7-5-24（谷中霊園管理所）」／霊園全体のため、管理所の住所を国土地理院の住所検索で座標にした"
+  },
+  {
+   "id": "sp_061",
+   "name": "台東リバーサイドスポーツセンター",
+   "category": "facility",
+   "lat": 35.717751,
+   "lon": 139.804153,
+   "source": "official_address",
+   "source_detail": "台東区芸術文化財団（指定管理者）公式サイト https://www.taitogeibun.net/riverside/riyou/access/ ／台東区オープンデータ「スポーツ施設一覧」／住所「〒111-0024 東京都台東区今戸1-1-10」／公式情報の住所を国土地理院の住所検索で座標にした"
+  },
+  {
+   "id": "sp_062",
+   "name": "浅草ROX",
+   "category": "town",
+   "lat": 35.71294,
+   "lon": 139.793137,
+   "source": "official_address",
+   "source_detail": "浅草ROX 公式サイト https://www.rox.co.jp/access/／住所「〒111-0032 東京都台東区浅草1-25-15」／公式情報の住所を国土地理院の住所検索で座標にした"
+  },
+  {
+   "id": "sp_063",
+   "name": "ヨドバシカメラ マルチメディア上野",
+   "category": "town",
+   "lat": 35.711361,
+   "lon": 139.774506,
+   "source": "official_address",
+   "source_detail": "東京都産業労働局 公式観光案内サイト Tokyo Tourist Information https://tokyotouristinfo.com/detail/M0290／住所「〒110-0005 東京都台東区上野4-10-10」／公式情報の住所を国土地理院の住所検索で座標にした"
+  },
+  {
+   "id": "sp_064",
+   "name": "松坂屋上野店",
+   "category": "town",
+   "lat": 35.707516,
+   "lon": 139.773193,
+   "source": "official_address",
+   "source_detail": "松坂屋上野店 公式サイト https://www.matsuzakaya.co.jp/ueno/access.html／住所「〒110-8503 東京都台東区上野3-29-5」／公式情報の住所を国土地理院の住所検索で座標にした"
+  },
+  {
+   "id": "sp_065",
+   "name": "モンベル 御徒町店",
+   "category": "town",
+   "lat": 35.706493,
+   "lon": 139.773788,
+   "source": "official_address",
+   "source_detail": "モンベル 公式サイト 店舗情報 https://store.montbell.jp/search/shopinfo/?shop_no=678541／住所「〒110-0005 東京都台東区上野3-22-6 コムテラス御徒町」／公式情報の住所を国土地理院の住所検索で座標にした（公式の店名は「上野店」ではなく「御徒町店」）"
+  },
+  {
+   "id": "sp_066",
+   "name": "多慶屋",
+   "category": "town",
+   "lat": 35.707256,
+   "lon": 139.776505,
+   "source": "official_address",
+   "source_detail": "多慶屋 公式サイト https://www.takeya.co.jp/shop/access/／住所「東京都台東区台東4-33-2」／公式情報の住所を国土地理院の住所検索で座標にした"
+  },
+  {
+   "id": "sp_067",
+   "name": "PARCO_ya 上野",
+   "category": "town",
+   "lat": 35.70697,
+   "lon": 139.772964,
+   "source": "official_address",
+   "source_detail": "株式会社パルコ 公式サイト ONLINE PARCO 店舗ページ https://online.parco.jp/shop/top/parcoya-ueno/／住所「東京都台東区上野3-24-6（上野フロンティアタワー）」／公式情報の住所を国土地理院の住所検索で座標にした"
+  },
+  {
+   "id": "sp_068",
+   "name": "浅草ビューホテル",
+   "category": "town",
+   "lat": 35.715073,
+   "lon": 139.792282,
+   "source": "official_address",
+   "source_detail": "浅草ビューホテル 公式サイト https://www.viewhotels.co.jp/asakusa/access/／住所「〒111-8765 東京都台東区西浅草3-17-1」／公式情報の住所を国土地理院の住所検索で座標にした"
+  },
+  {
+   "id": "sp_069",
+   "name": "吉池本店",
+   "category": "town",
+   "lat": 35.707405,
+   "lon": 139.77446,
+   "source": "official_address",
+   "source_detail": "株式会社吉池 公式サイト https://www.yoshiike-group.co.jp/group_profile.html／住所「〒110-0005 東京都台東区上野3-27-12」／公式情報の住所を国土地理院の住所検索で座標にした（公式の店名は「吉池本店」）"
   }
  ]
 }
