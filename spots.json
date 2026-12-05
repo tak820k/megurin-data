@@ -1,0 +1,533 @@
+{
+ "format_version": 1,
+ "version": "2026-12-05",
+ "categories": [
+  {
+   "id": "temple",
+   "name": "寺社"
+  },
+  {
+   "id": "museum",
+   "name": "博物館・美術館"
+  },
+  {
+   "id": "park",
+   "name": "公園・庭園"
+  },
+  {
+   "id": "historic",
+   "name": "史跡・文化財"
+  },
+  {
+   "id": "town",
+   "name": "商店街・遊び場"
+  },
+  {
+   "id": "facility",
+   "name": "公共施設"
+  }
+ ],
+ "sources": [
+  {
+   "id": "taito_od",
+   "name": "台東区オープンデータ「施設地図情報」",
+   "url": "https://www.city.taito.lg.jp/kusei/online/opendata/seikatu/shisethutizujouhou.html",
+   "license": "CC BY 4.0"
+  },
+  {
+   "id": "official_address",
+   "name": "各施設の公式情報の住所（座標は国土地理院の検索による）",
+   "url": "https://msearch.gsi.go.jp/",
+   "license": ""
+  }
+ ],
+ "spots": [
+  {
+   "id": "sp_001",
+   "name": "浅草寺",
+   "category": "temple",
+   "lat": 35.714675,
+   "lon": 139.796823,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_002",
+   "name": "雷門",
+   "category": "historic",
+   "lat": 35.711205,
+   "lon": 139.796383,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_003",
+   "name": "鷲神社",
+   "category": "temple",
+   "lat": 35.722414,
+   "lon": 139.792013,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_004",
+   "name": "一葉記念館",
+   "category": "museum",
+   "lat": 35.725623,
+   "lon": 139.792823,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_005",
+   "name": "上野公園",
+   "category": "park",
+   "lat": 35.717064,
+   "lon": 139.775105,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_006",
+   "name": "台東区役所",
+   "category": "facility",
+   "lat": 35.712634,
+   "lon": 139.779715,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_007",
+   "name": "中央図書館",
+   "category": "facility",
+   "lat": 35.717234,
+   "lon": 139.789904,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_008",
+   "name": "鳥越神社",
+   "category": "temple",
+   "lat": 35.701986,
+   "lon": 139.785695,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_009",
+   "name": "隅田公園",
+   "category": "park",
+   "lat": 35.715145,
+   "lon": 139.802922,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_010",
+   "name": "浅草橋区民館",
+   "category": "facility",
+   "lat": 35.699456,
+   "lon": 139.783475,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_011",
+   "name": "東京国立博物館",
+   "category": "museum",
+   "lat": 35.718804,
+   "lon": 139.776534,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_012",
+   "name": "国立科学博物館",
+   "category": "museum",
+   "lat": 35.716294,
+   "lon": 139.776515,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_013",
+   "name": "国立西洋美術館",
+   "category": "museum",
+   "lat": 35.715384,
+   "lon": 139.775795,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_014",
+   "name": "東京都美術館",
+   "category": "museum",
+   "lat": 35.717204,
+   "lon": 139.772855,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_015",
+   "name": "上野動物園",
+   "category": "park",
+   "lat": 35.716151,
+   "lon": 139.772495,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_016",
+   "name": "上野東照宮",
+   "category": "temple",
+   "lat": 35.715314,
+   "lon": 139.770695,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_017",
+   "name": "寛永寺",
+   "category": "temple",
+   "lat": 35.721794,
+   "lon": 139.774505,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_018",
+   "name": "朝倉彫塑館",
+   "category": "museum",
+   "lat": 35.726783,
+   "lon": 139.768635,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_019",
+   "name": "書道博物館",
+   "category": "museum",
+   "lat": 35.724643,
+   "lon": 139.776294,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_020",
+   "name": "下町風俗資料館",
+   "category": "museum",
+   "lat": 35.710254,
+   "lon": 139.772715,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_021",
+   "name": "国際子ども図書館",
+   "category": "museum",
+   "lat": 35.719474,
+   "lon": 139.773825,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_022",
+   "name": "黒田記念館",
+   "category": "museum",
+   "lat": 35.718814,
+   "lon": 139.773345,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_023",
+   "name": "旧東京音楽学校奏楽堂",
+   "category": "historic",
+   "lat": 35.718064,
+   "lon": 139.773115,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_024",
+   "name": "横山大観記念館",
+   "category": "museum",
+   "lat": 35.712204,
+   "lon": 139.768275,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_025",
+   "name": "子規庵",
+   "category": "historic",
+   "lat": 35.724483,
+   "lon": 139.776384,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_026",
+   "name": "浅草神社",
+   "category": "temple",
+   "lat": 35.715055,
+   "lon": 139.797523,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_027",
+   "name": "待乳山聖天（本龍院）",
+   "category": "temple",
+   "lat": 35.717315,
+   "lon": 139.803033,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_028",
+   "name": "小野照崎神社",
+   "category": "temple",
+   "lat": 35.722004,
+   "lon": 139.783664,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_029",
+   "name": "下谷神社",
+   "category": "temple",
+   "lat": 35.710745,
+   "lon": 139.781295,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_030",
+   "name": "入谷鬼子母神（真源寺）",
+   "category": "temple",
+   "lat": 35.719754,
+   "lon": 139.782834,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_031",
+   "name": "浅草文化観光センター",
+   "category": "facility",
+   "lat": 35.71065,
+   "lon": 139.796535,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_032",
+   "name": "不忍弁天堂",
+   "category": "temple",
+   "lat": 35.712074,
+   "lon": 139.771275,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_033",
+   "name": "上野の大仏",
+   "category": "historic",
+   "lat": 35.714444,
+   "lon": 139.772765,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_034",
+   "name": "清水観音堂",
+   "category": "temple",
+   "lat": 35.712654,
+   "lon": 139.773555,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_035",
+   "name": "西郷隆盛像",
+   "category": "historic",
+   "lat": 35.711624,
+   "lon": 139.774005,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_036",
+   "name": "旧寛永寺五重塔",
+   "category": "historic",
+   "lat": 35.715704,
+   "lon": 139.771765,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_037",
+   "name": "表慶館",
+   "category": "museum",
+   "lat": 35.718704,
+   "lon": 139.775295,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_038",
+   "name": "伝法院",
+   "category": "temple",
+   "lat": 35.713295,
+   "lon": 139.795363,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_039",
+   "name": "浅草富士浅間神社",
+   "category": "temple",
+   "lat": 35.719194,
+   "lon": 139.798313,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_040",
+   "name": "東本願寺",
+   "category": "temple",
+   "lat": 35.711715,
+   "lon": 139.789554,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_041",
+   "name": "曹源寺（かっぱ寺）",
+   "category": "temple",
+   "lat": 35.715334,
+   "lon": 139.786504,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_042",
+   "name": "飛不動（正宝院）",
+   "category": "temple",
+   "lat": 35.724233,
+   "lon": 139.791943,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_043",
+   "name": "江戸六地蔵（東禅寺）",
+   "category": "historic",
+   "lat": 35.724074,
+   "lon": 139.800293,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_044",
+   "name": "岡倉天心記念公園",
+   "category": "park",
+   "lat": 35.726373,
+   "lon": 139.766555,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_045",
+   "name": "東京藝術大学大学美術館",
+   "category": "museum",
+   "lat": 35.719234,
+   "lon": 139.771725,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_046",
+   "name": "上野の森美術館",
+   "category": "museum",
+   "lat": 35.712624,
+   "lon": 139.774825,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_047",
+   "name": "大名時計博物館",
+   "category": "museum",
+   "lat": 35.721243,
+   "lon": 139.766345,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_048",
+   "name": "江戸たいとう伝統工芸館",
+   "category": "museum",
+   "lat": 35.716274,
+   "lon": 139.793863,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_049",
+   "name": "世界のカバン博物館",
+   "category": "museum",
+   "lat": 35.708045,
+   "lon": 139.795301,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_050",
+   "name": "旧吉田屋酒店（下町風俗資料館付設展示場）",
+   "category": "museum",
+   "lat": 35.721323,
+   "lon": 139.770875,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_051",
+   "name": "ねぎし三平堂",
+   "category": "museum",
+   "lat": 35.724933,
+   "lon": 139.776224,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_052",
+   "name": "東京文化会館",
+   "category": "facility",
+   "lat": 35.714244,
+   "lon": 139.775305,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_053",
+   "name": "浅草公会堂",
+   "category": "facility",
+   "lat": 35.712615,
+   "lon": 139.795113,
+   "source": "taito_od"
+  },
+  {
+   "id": "sp_054",
+   "name": "不忍池",
+   "category": "park",
+   "lat": 35.712014,
+   "lon": 139.769687,
+   "source": "official_address",
+   "source_detail": "台東区公式観光情報サイト TAITOおでかけナビ https://t-navi.city.taito.lg.jp/spot/1035／住所「〒110-0007 東京都台東区上野公園5-20」／住所の街区が広く池から離れるため、座標は国土地理院の地名検索「不忍池」の位置を使った"
+  },
+  {
+   "id": "sp_055",
+   "name": "アメ横商店街",
+   "category": "town",
+   "lat": 35.709663,
+   "lon": 139.774872,
+   "source": "official_address",
+   "source_detail": "台東区公式観光情報サイト TAITOおでかけナビ https://t-navi.city.taito.lg.jp/spot/1033／住所「〒110-0005 東京都台東区上野6-10」／公式情報の住所を国土地理院の住所検索で座標にした"
+  },
+  {
+   "id": "sp_056",
+   "name": "蔵前神社",
+   "category": "temple",
+   "lat": 35.704826,
+   "lon": 139.792068,
+   "source": "official_address",
+   "source_detail": "藏前神社 公式ホームページ https://kuramaejinja.tokyo/／住所「〒111-0051 東京都台東区蔵前3-14-11」／公式情報の住所を国土地理院の住所検索で座標にした"
+  },
+  {
+   "id": "sp_057",
+   "name": "旧岩崎邸庭園",
+   "category": "park",
+   "lat": 35.709312,
+   "lon": 139.768509,
+   "source": "official_address",
+   "source_detail": "東京都公園協会「公園へ行こう！」 https://www.tokyo-park.or.jp/park/kyu-iwasaki-tei/index.html／住所「東京都台東区池之端1-3-45」／公式情報の住所を国土地理院の住所検索で座標にした"
+  },
+  {
+   "id": "sp_058",
+   "name": "浅草花やしき",
+   "category": "town",
+   "lat": 35.715191,
+   "lon": 139.794983,
+   "source": "official_address",
+   "source_detail": "浅草花やしき 公式サイト https://www.hanayashiki.net/／住所「〒111-0032 東京都台東区浅草2-28-1」／公式情報の住所を国土地理院の住所検索で座標にした"
+  },
+  {
+   "id": "sp_059",
+   "name": "かっぱ橋道具街",
+   "category": "town",
+   "lat": 35.716309,
+   "lon": 139.788712,
+   "source": "official_address",
+   "source_detail": "東京合羽橋商店街振興組合 公式サイト https://www.kappabashi.or.jp/／住所「〒111-0036 東京都台東区松が谷3-18-2（東京合羽橋商店街振興組合）」／通り全体のため、組合の所在地の住所を国土地理院の住所検索で座標にした"
+  },
+  {
+   "id": "sp_060",
+   "name": "谷中霊園",
+   "category": "park",
+   "lat": 35.723972,
+   "lon": 139.770264,
+   "source": "official_address",
+   "source_detail": "東京都公園協会「TOKYO霊園さんぽ」 https://www.tokyo-park.or.jp/reien/yanaka/index.html／住所「〒110-0001 東京都台東区谷中7-5-24（谷中霊園管理所）」／霊園全体のため、管理所の住所を国土地理院の住所検索で座標にした"
+  }
+ ]
+}
