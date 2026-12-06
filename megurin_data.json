@@ -1,6 +1,6 @@
 {
  "format_version": 1,
- "version": "2026-11-05",
+ "version": "2026-12-09",
  "fare": {
   "adult": 100,
   "child": 100,
@@ -22285,7 +22285,7 @@
      "pole_no": "16",
      "name": "入谷駅入口",
      "lat": 35.721514,
-     "lon": 139.784304,
+     "lon": 139.782866,
      "offset_min": 26,
      "terminal_only": false
     },
@@ -22294,7 +22294,7 @@
      "pole_no": "17",
      "name": "大正小学校",
      "lat": 35.721224,
-     "lon": 139.786914,
+     "lon": 139.786693,
      "offset_min": 28,
      "terminal_only": false
     },
@@ -76238,8 +76238,8 @@
      "bscd": "",
      "pole_no": "12",
      "name": "浅草病院前",
-     "lat": 35.72288169311534,
-     "lon": 139.80733153747,
+     "lat": 35.722882,
+     "lon": 139.807996,
      "offset_min": 2,
      "terminal_only": false,
      "order": 3

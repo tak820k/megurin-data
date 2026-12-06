@@ -1,0 +1,36 @@
+{
+ "format_version": 1,
+ "version": "2026-12-09",
+ "suspensions": [
+  {
+   "id": "sus_20261208_eiju",
+   "route_id": "minami",
+   "pole_no": "2",
+   "stop_name": "永寿総合病院",
+   "start_date": "2026-12-08",
+   "end_date": "2026-12-09",
+   "message": "12月8日・9日は、沿道工事のため南めぐりん「永寿総合病院」に停車しません。",
+   "source_url": "https://www.city.taito.lg.jp/kenchiku/kotsu/megurin/ukai/20261101ukai.html"
+  },
+  {
+   "id": "sus_kikusui_asakusakikusuidori",
+   "route_id": "minami",
+   "pole_no": "18",
+   "stop_name": "浅草菊水通り",
+   "start_date": "2026-10-13",
+   "end_date": "2027-03-31",
+   "message": "菊水通りの工事のため、2026年10月13日から2027年3月末まで、南めぐりん「浅草菊水通り」「西浅草」に停車しません。「浅草菊水通り」始発の便は「菊屋橋」始発に変わります。",
+   "source_url": "https://www.city.taito.lg.jp/kenchiku/kotsu/megurin/ukai/2026kikusui-doriukai.html"
+  },
+  {
+   "id": "sus_kikusui_nishiasakusa",
+   "route_id": "minami",
+   "pole_no": "19",
+   "stop_name": "西浅草",
+   "start_date": "2026-10-13",
+   "end_date": "2027-03-31",
+   "message": "菊水通りの工事のため、2026年10月13日から2027年3月末まで、南めぐりん「浅草菊水通り」「西浅草」に停車しません。「浅草菊水通り」始発の便は「菊屋橋」始発に変わります。",
+   "source_url": "https://www.city.taito.lg.jp/kenchiku/kotsu/megurin/ukai/2026kikusui-doriukai.html"
+  }
+ ]
+}
