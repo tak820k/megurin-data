@@ -1,6 +1,6 @@
 {
  "format_version": 1,
- "version": "2026-12-06",
+ "version": "2026-12-07",
  "categories": [
   {
    "id": "temple",
@@ -48,7 +48,8 @@
    "category": "temple",
    "lat": 35.714675,
    "lon": 139.796823,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "東京最古のお寺。本堂と五重塔があり、仲見世通りから参拝できます。"
   },
   {
    "id": "sp_002",
@@ -56,7 +57,8 @@
    "category": "historic",
    "lat": 35.711205,
    "lon": 139.796383,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "浅草寺の表門。「風雷神門」が正式名で、大提灯が浅草の象徴です。"
   },
   {
    "id": "sp_003",
@@ -64,7 +66,8 @@
    "category": "temple",
    "lat": 35.722414,
    "lon": 139.792013,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "酉の市で知られる神社。熊手を授かる参拝者でにぎわいます。"
   },
   {
    "id": "sp_004",
@@ -72,7 +75,8 @@
    "category": "museum",
    "lat": 35.725623,
    "lon": 139.792823,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "作家・樋口一葉の資料を展示する記念館。五千円札の肖像でも知られます。"
   },
   {
    "id": "sp_005",
@@ -80,7 +84,8 @@
    "category": "park",
    "lat": 35.717064,
    "lon": 139.775105,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "博物館や動物園、桜並木がある広い公園。上野の文化の中心です。"
   },
   {
    "id": "sp_006",
@@ -88,7 +93,8 @@
    "category": "facility",
    "lat": 35.712634,
    "lon": 139.779715,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "台東区の行政の中心。区の手続きの窓口があります。"
   },
   {
    "id": "sp_007",
@@ -96,7 +102,8 @@
    "category": "facility",
    "lat": 35.717234,
    "lon": 139.789904,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "台東区立の中央図書館。本や資料の閲覧・貸出ができます。"
   },
   {
    "id": "sp_008",
@@ -104,7 +111,8 @@
    "category": "temple",
    "lat": 35.701986,
    "lon": 139.785695,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "鳥越祭で知られる神社。重い神輿が有名です。"
   },
   {
    "id": "sp_009",
@@ -112,7 +120,8 @@
    "category": "park",
    "lat": 35.715145,
    "lon": 139.802922,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "隅田川沿いの公園。桜の名所で、対岸に東京スカイツリーが見えます。"
   },
   {
    "id": "sp_010",
@@ -120,7 +129,8 @@
    "category": "facility",
    "lat": 35.699456,
    "lon": 139.783475,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "浅草橋にある区民館。地域の集まりや講座に使われます。"
   },
   {
    "id": "sp_011",
@@ -128,7 +138,8 @@
    "category": "museum",
    "lat": 35.718804,
    "lon": 139.776534,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "日本最古の博物館。国宝や重要文化財を多く収蔵しています。"
   },
   {
    "id": "sp_012",
@@ -136,7 +147,8 @@
    "category": "museum",
    "lat": 35.716294,
    "lon": 139.776515,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "科学と自然の博物館。恐竜の骨格や動物の標本が人気です。"
   },
   {
    "id": "sp_013",
@@ -144,7 +156,8 @@
    "category": "museum",
    "lat": 35.715384,
    "lon": 139.775795,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "モネやロダンなど西洋美術を集めた美術館。前庭の彫刻も見どころです。"
   },
   {
    "id": "sp_014",
@@ -152,7 +165,8 @@
    "category": "museum",
    "lat": 35.717204,
    "lon": 139.772855,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "企画展や公募展が開かれる美術館。前川國男の設計の建物です。"
   },
   {
    "id": "sp_015",
@@ -160,7 +174,8 @@
    "category": "park",
    "lat": 35.716151,
    "lon": 139.772495,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "日本最古の動物園。多くの動物たちに会えます。"
   },
   {
    "id": "sp_016",
@@ -168,7 +183,8 @@
    "category": "temple",
    "lat": 35.715314,
    "lon": 139.770695,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "徳川家康をまつる神社。金の社殿と牡丹苑で知られます。"
   },
   {
    "id": "sp_017",
@@ -176,7 +192,8 @@
    "category": "temple",
    "lat": 35.721794,
    "lon": 139.774505,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "徳川将軍家の菩提寺として創建されたお寺。上野の山にあります。"
   },
   {
    "id": "sp_018",
@@ -184,7 +201,8 @@
    "category": "museum",
    "lat": 35.726783,
    "lon": 139.768635,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "彫刻家・朝倉文夫のアトリエ兼住居を公開した美術館。"
   },
   {
    "id": "sp_019",
@@ -192,7 +210,8 @@
    "category": "museum",
    "lat": 35.724643,
    "lon": 139.776294,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "書の歴史を伝える博物館。中国と日本の名品を収蔵します。"
   },
   {
    "id": "sp_020",
@@ -200,7 +219,8 @@
    "category": "museum",
    "lat": 35.710254,
    "lon": 139.772715,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "下町の暮らしを再現した資料館。実物大の長屋の展示があります。"
   },
   {
    "id": "sp_021",
@@ -208,7 +228,8 @@
    "category": "museum",
    "lat": 35.719474,
    "lon": 139.773825,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "子どもの本専門の図書館。明治時代の建物を改修した白い建物です。"
   },
   {
    "id": "sp_022",
@@ -216,7 +237,8 @@
    "category": "museum",
    "lat": 35.718814,
    "lon": 139.773345,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "洋画家・黒田清輝の記念館。アトリエを公開しています。"
   },
   {
    "id": "sp_023",
@@ -224,7 +246,8 @@
    "category": "historic",
    "lat": 35.718064,
    "lon": 139.773115,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "日本最古の洋式音楽ホール。国の重要文化財です。"
   },
   {
    "id": "sp_024",
@@ -232,7 +255,8 @@
    "category": "museum",
    "lat": 35.712204,
    "lon": 139.768275,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "日本画家・横山大観の住居兼アトリエを公開した記念館。"
   },
   {
    "id": "sp_025",
@@ -240,7 +264,8 @@
    "category": "historic",
    "lat": 35.724483,
    "lon": 139.776384,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "俳人・正岡子規が晩年を過ごした住まい。庭に面した書斎があります。"
   },
   {
    "id": "sp_026",
@@ -248,7 +273,8 @@
    "category": "temple",
    "lat": 35.715055,
    "lon": 139.797523,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "浅草寺のそばにある神社。三社祭で知られます。"
   },
   {
    "id": "sp_027",
@@ -256,7 +282,8 @@
    "category": "temple",
    "lat": 35.717315,
    "lon": 139.803033,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "大根をお供えするお寺。隅田川と東京スカイツリーが見えます。"
   },
   {
    "id": "sp_028",
@@ -264,7 +291,8 @@
    "category": "temple",
    "lat": 35.722004,
    "lon": 139.783664,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "落語家ゆかりの神社。狛犬ならぬ狛寅がいます。"
   },
   {
    "id": "sp_029",
@@ -272,7 +300,8 @@
    "category": "temple",
    "lat": 35.710745,
    "lon": 139.781295,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "都内最古の稲荷神社と伝わります。パンダの御朱印も人気です。"
   },
   {
    "id": "sp_030",
@@ -280,7 +309,8 @@
    "category": "temple",
    "lat": 35.719754,
    "lon": 139.782834,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "朝顔市で知られるお寺。「恐れ入谷の鬼子母神」の語呂でも有名です。"
   },
   {
    "id": "sp_031",
@@ -288,7 +318,8 @@
    "category": "facility",
    "lat": 35.71065,
    "lon": 139.796535,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "雷門の向かいにある観光案内所。8階の展望テラスから浅草が見渡せます。"
   },
   {
    "id": "sp_032",
@@ -296,7 +327,8 @@
    "category": "temple",
    "lat": 35.712074,
    "lon": 139.771275,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "不忍池の中の島にあるお堂。びわ湖の竹生島を模して作られました。"
   },
   {
    "id": "sp_033",
@@ -304,7 +336,8 @@
    "category": "historic",
    "lat": 35.714444,
    "lon": 139.772765,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "関東大震災で頭部が落ちた大仏。「これ以上落ちない」で合格祈願に人気です。"
   },
   {
    "id": "sp_034",
@@ -312,7 +345,8 @@
    "category": "temple",
    "lat": 35.712654,
    "lon": 139.773555,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "京都の清水寺を模したお堂。「月の松」から弁天堂が見えます。"
   },
   {
    "id": "sp_035",
@@ -320,7 +354,8 @@
    "category": "historic",
    "lat": 35.711624,
    "lon": 139.774005,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "上野のシンボルの銅像。愛犬ツンと一緒の姿です。"
   },
   {
    "id": "sp_036",
@@ -328,7 +363,8 @@
    "category": "historic",
    "lat": 35.715704,
    "lon": 139.771765,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "上野動物園の中にある五重塔。国の重要文化財です。"
   },
   {
    "id": "sp_037",
@@ -336,7 +372,8 @@
    "category": "museum",
    "lat": 35.718704,
    "lon": 139.775295,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "東京国立博物館の建物のひとつ。明治時代の洋風建築です。"
   },
   {
    "id": "sp_038",
@@ -344,7 +381,8 @@
    "category": "temple",
    "lat": 35.713295,
    "lon": 139.795363,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "浅草寺の庭園と宝物収蔵庫。通常は非公開の国指定名勝です。"
   },
   {
    "id": "sp_039",
@@ -352,7 +390,8 @@
    "category": "temple",
    "lat": 35.719194,
    "lon": 139.798313,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "浅草富士と呼ばれる富士塚のある神社。"
   },
   {
    "id": "sp_040",
@@ -360,7 +399,8 @@
    "category": "temple",
    "lat": 35.711715,
    "lon": 139.789554,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "大きな本堂を持つお寺。浅草の南にあります。"
   },
   {
    "id": "sp_041",
@@ -368,7 +408,8 @@
    "category": "temple",
    "lat": 35.715334,
    "lon": 139.786504,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "河童のミイラの伝説で知られ、「かっぱ寺」と呼ばれます。"
   },
   {
    "id": "sp_042",
@@ -376,7 +417,8 @@
    "category": "temple",
    "lat": 35.724233,
    "lon": 139.791943,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "航空安全の守り神として知られるお寺。"
   },
   {
    "id": "sp_043",
@@ -384,7 +426,8 @@
    "category": "historic",
    "lat": 35.724074,
    "lon": 139.800293,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "江戸六地蔵のひとつをまつるお寺。"
   },
   {
    "id": "sp_044",
@@ -392,7 +435,8 @@
    "category": "park",
    "lat": 35.726373,
    "lon": 139.766555,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "美術教育者・岡倉天心の屋敷跡の公園。"
   },
   {
    "id": "sp_045",
@@ -400,7 +444,8 @@
    "category": "museum",
    "lat": 35.719234,
    "lon": 139.771725,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "東京藝術大学の美術館。卒業制作展なども開かれます。"
   },
   {
    "id": "sp_046",
@@ -408,7 +453,8 @@
    "category": "museum",
    "lat": 35.712624,
    "lon": 139.774825,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "上野公園の入口にある美術館。企画展が中心です。"
   },
   {
    "id": "sp_047",
@@ -416,7 +462,8 @@
    "category": "museum",
    "lat": 35.721243,
    "lon": 139.766345,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "江戸時代の和時計などを集めた小さな博物館。"
   },
   {
    "id": "sp_048",
@@ -424,7 +471,8 @@
    "category": "museum",
    "lat": 35.716274,
    "lon": 139.793863,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "台東区の伝統工芸品を展示・実演する施設。"
   },
   {
    "id": "sp_049",
@@ -432,7 +480,8 @@
    "category": "museum",
    "lat": 35.708045,
    "lon": 139.795301,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "世界各地のカバンを集めた博物館。"
   },
   {
    "id": "sp_050",
@@ -440,7 +489,8 @@
    "category": "museum",
    "lat": 35.721323,
    "lon": 139.770875,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "昔の酒屋の建物を移築・公開した資料館。"
   },
   {
    "id": "sp_051",
@@ -448,7 +498,8 @@
    "category": "museum",
    "lat": 35.724933,
    "lon": 139.776224,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "根岸にある子規ゆかりの堂。子規庵の近くです。"
   },
   {
    "id": "sp_052",
@@ -456,7 +507,8 @@
    "category": "facility",
    "lat": 35.714244,
    "lon": 139.775305,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "コンサートやオペラ、バレエのホール。西洋音楽の殿堂です。"
   },
   {
    "id": "sp_053",
@@ -464,7 +516,8 @@
    "category": "facility",
    "lat": 35.712615,
    "lon": 139.795113,
-   "source": "taito_od"
+   "source": "taito_od",
+   "description": "演芸や公演が開かれるホール。浅草の文化拠点です。"
   },
   {
    "id": "sp_054",
@@ -473,7 +526,8 @@
    "lat": 35.712014,
    "lon": 139.769687,
    "source": "official_address",
-   "source_detail": "台東区公式観光情報サイト TAITOおでかけナビ https://t-navi.city.taito.lg.jp/spot/1035／住所「〒110-0007 東京都台東区上野公園5-20」／住所の街区が広く池から離れるため、座標は国土地理院の地名検索「不忍池」の位置を使った"
+   "source_detail": "台東区公式観光情報サイト TAITOおでかけナビ https://t-navi.city.taito.lg.jp/spot/1035／住所「〒110-0007 東京都台東区上野公園5-20」／住所の街区が広く池から離れるため、座標は国土地理院の地名検索「不忍池」の位置を使った",
+   "description": "夏にハスの花が咲く大きな池。ボートも楽しめます。"
   },
   {
    "id": "sp_055",
@@ -482,7 +536,8 @@
    "lat": 35.709663,
    "lon": 139.774872,
    "source": "official_address",
-   "source_detail": "台東区公式観光情報サイト TAITOおでかけナビ https://t-navi.city.taito.lg.jp/spot/1033／住所「〒110-0005 東京都台東区上野6-10」／公式情報の住所を国土地理院の住所検索で座標にした"
+   "source_detail": "台東区公式観光情報サイト TAITOおでかけナビ https://t-navi.city.taito.lg.jp/spot/1033／住所「〒110-0005 東京都台東区上野6-10」／公式情報の住所を国土地理院の住所検索で座標にした",
+   "description": "上野と御徒町の間のにぎやかな商店街。食品や衣料が安く買えます。"
   },
   {
    "id": "sp_056",
@@ -491,7 +546,8 @@
    "lat": 35.704826,
    "lon": 139.792068,
    "source": "official_address",
-   "source_detail": "藏前神社 公式ホームページ https://kuramaejinja.tokyo/／住所「〒111-0051 東京都台東区蔵前3-14-11」／公式情報の住所を国土地理院の住所検索で座標にした"
+   "source_detail": "藏前神社 公式ホームページ https://kuramaejinja.tokyo/／住所「〒111-0051 東京都台東区蔵前3-14-11」／公式情報の住所を国土地理院の住所検索で座標にした",
+   "description": "蔵前にある神社。江戸時代から続く地元の守り神です。"
   },
   {
    "id": "sp_057",
@@ -500,7 +556,8 @@
    "lat": 35.709312,
    "lon": 139.768509,
    "source": "official_address",
-   "source_detail": "東京都公園協会「公園へ行こう！」 https://www.tokyo-park.or.jp/park/kyu-iwasaki-tei/index.html／住所「東京都台東区池之端1-3-45」／公式情報の住所を国土地理院の住所検索で座標にした"
+   "source_detail": "東京都公園協会「公園へ行こう！」 https://www.tokyo-park.or.jp/park/kyu-iwasaki-tei/index.html／住所「東京都台東区池之端1-3-45」／公式情報の住所を国土地理院の住所検索で座標にした",
+   "description": "岩崎家の旧邸宅と庭園。ジョサイア・コンドル設計の洋館が見どころです。"
   },
   {
    "id": "sp_058",
@@ -509,7 +566,8 @@
    "lat": 35.715191,
    "lon": 139.794983,
    "source": "official_address",
-   "source_detail": "浅草花やしき 公式サイト https://www.hanayashiki.net/／住所「〒111-0032 東京都台東区浅草2-28-1」／公式情報の住所を国土地理院の住所検索で座標にした"
+   "source_detail": "浅草花やしき 公式サイト https://www.hanayashiki.net/／住所「〒111-0032 東京都台東区浅草2-28-1」／公式情報の住所を国土地理院の住所検索で座標にした",
+   "description": "日本最古の遊園地とされるレトロな遊園地。"
   },
   {
    "id": "sp_059",
@@ -518,7 +576,8 @@
    "lat": 35.716309,
    "lon": 139.788712,
    "source": "official_address",
-   "source_detail": "東京合羽橋商店街振興組合 公式サイト https://www.kappabashi.or.jp/／住所「〒111-0036 東京都台東区松が谷3-18-2（東京合羽橋商店街振興組合）」／通り全体のため、組合の所在地の住所を国土地理院の住所検索で座標にした"
+   "source_detail": "東京合羽橋商店街振興組合 公式サイト https://www.kappabashi.or.jp/／住所「〒111-0036 東京都台東区松が谷3-18-2（東京合羽橋商店街振興組合）」／通り全体のため、組合の所在地の住所を国土地理院の住所検索で座標にした",
+   "description": "調理道具と食品サンプルが並ぶ問屋街。大きなコック像が目印です。"
   },
   {
    "id": "sp_060",
@@ -527,7 +586,8 @@
    "lat": 35.723972,
    "lon": 139.770264,
    "source": "official_address",
-   "source_detail": "東京都公園協会「TOKYO霊園さんぽ」 https://www.tokyo-park.or.jp/reien/yanaka/index.html／住所「〒110-0001 東京都台東区谷中7-5-24（谷中霊園管理所）」／霊園全体のため、管理所の住所を国土地理院の住所検索で座標にした"
+   "source_detail": "東京都公園協会「TOKYO霊園さんぽ」 https://www.tokyo-park.or.jp/reien/yanaka/index.html／住所「〒110-0001 東京都台東区谷中7-5-24（谷中霊園管理所）」／霊園全体のため、管理所の住所を国土地理院の住所検索で座標にした",
+   "description": "徳川慶喜の墓所もある大きな霊園。桜並木でも知られます。"
   },
   {
    "id": "sp_061",
@@ -536,7 +596,8 @@
    "lat": 35.717751,
    "lon": 139.804153,
    "source": "official_address",
-   "source_detail": "台東区芸術文化財団（指定管理者）公式サイト https://www.taitogeibun.net/riverside/riyou/access/ ／台東区オープンデータ「スポーツ施設一覧」／住所「〒111-0024 東京都台東区今戸1-1-10」／公式情報の住所を国土地理院の住所検索で座標にした"
+   "source_detail": "台東区芸術文化財団（指定管理者）公式サイト https://www.taitogeibun.net/riverside/riyou/access/ ／台東区オープンデータ「スポーツ施設一覧」／住所「〒111-0024 東京都台東区今戸1-1-10」／公式情報の住所を国土地理院の住所検索で座標にした",
+   "description": "隅田川沿いの区立スポーツ施設。プールや体育館があります。"
   },
   {
    "id": "sp_062",
@@ -545,7 +606,8 @@
    "lat": 35.71294,
    "lon": 139.793137,
    "source": "official_address",
-   "source_detail": "浅草ROX 公式サイト https://www.rox.co.jp/access/／住所「〒111-0032 東京都台東区浅草1-25-15」／公式情報の住所を国土地理院の住所検索で座標にした"
+   "source_detail": "浅草ROX 公式サイト https://www.rox.co.jp/access/／住所「〒111-0032 東京都台東区浅草1-25-15」／公式情報の住所を国土地理院の住所検索で座標にした",
+   "description": "浅草の複合商業施設。ショッピングや食事が楽しめます。"
   },
   {
    "id": "sp_063",
@@ -554,7 +616,8 @@
    "lat": 35.711361,
    "lon": 139.774506,
    "source": "official_address",
-   "source_detail": "東京都産業労働局 公式観光案内サイト Tokyo Tourist Information https://tokyotouristinfo.com/detail/M0290／住所「〒110-0005 東京都台東区上野4-10-10」／公式情報の住所を国土地理院の住所検索で座標にした"
+   "source_detail": "東京都産業労働局 公式観光案内サイト Tokyo Tourist Information https://tokyotouristinfo.com/detail/M0290／住所「〒110-0005 東京都台東区上野4-10-10」／公式情報の住所を国土地理院の住所検索で座標にした",
+   "description": "上野駅前の大型家電量販店。"
   },
   {
    "id": "sp_064",
@@ -563,7 +626,8 @@
    "lat": 35.707516,
    "lon": 139.773193,
    "source": "official_address",
-   "source_detail": "松坂屋上野店 公式サイト https://www.matsuzakaya.co.jp/ueno/access.html／住所「〒110-8503 東京都台東区上野3-29-5」／公式情報の住所を国土地理院の住所検索で座標にした"
+   "source_detail": "松坂屋上野店 公式サイト https://www.matsuzakaya.co.jp/ueno/access.html／住所「〒110-8503 東京都台東区上野3-29-5」／公式情報の住所を国土地理院の住所検索で座標にした",
+   "description": "上野の老舗百貨店。パンダグッズでも知られます。"
   },
   {
    "id": "sp_065",
@@ -572,7 +636,8 @@
    "lat": 35.706493,
    "lon": 139.773788,
    "source": "official_address",
-   "source_detail": "モンベル 公式サイト 店舗情報 https://store.montbell.jp/search/shopinfo/?shop_no=678541／住所「〒110-0005 東京都台東区上野3-22-6 コムテラス御徒町」／公式情報の住所を国土地理院の住所検索で座標にした（公式の店名は「上野店」ではなく「御徒町店」）"
+   "source_detail": "モンベル 公式サイト 店舗情報 https://store.montbell.jp/search/shopinfo/?shop_no=678541／住所「〒110-0005 東京都台東区上野3-22-6 コムテラス御徒町」／公式情報の住所を国土地理院の住所検索で座標にした（公式の店名は「上野店」ではなく「御徒町店」）",
+   "description": "アウトドア用品の大型店。登山用品がそろいます。"
   },
   {
    "id": "sp_066",
@@ -581,7 +646,8 @@
    "lat": 35.707256,
    "lon": 139.776505,
    "source": "official_address",
-   "source_detail": "多慶屋 公式サイト https://www.takeya.co.jp/shop/access/／住所「東京都台東区台東4-33-2」／公式情報の住所を国土地理院の住所検索で座標にした"
+   "source_detail": "多慶屋 公式サイト https://www.takeya.co.jp/shop/access/／住所「東京都台東区台東4-33-2」／公式情報の住所を国土地理院の住所検索で座標にした",
+   "description": "紫色のビルが目印のディスカウントストア。"
   },
   {
    "id": "sp_067",
@@ -590,7 +656,8 @@
    "lat": 35.70697,
    "lon": 139.772964,
    "source": "official_address",
-   "source_detail": "株式会社パルコ 公式サイト ONLINE PARCO 店舗ページ https://online.parco.jp/shop/top/parcoya-ueno/／住所「東京都台東区上野3-24-6（上野フロンティアタワー）」／公式情報の住所を国土地理院の住所検索で座標にした"
+   "source_detail": "株式会社パルコ 公式サイト ONLINE PARCO 店舗ページ https://online.parco.jp/shop/top/parcoya-ueno/／住所「東京都台東区上野3-24-6（上野フロンティアタワー）」／公式情報の住所を国土地理院の住所検索で座標にした",
+   "description": "上野駅前の商業施設。レストランやショップが入っています。"
   },
   {
    "id": "sp_068",
@@ -599,7 +666,8 @@
    "lat": 35.715073,
    "lon": 139.792282,
    "source": "official_address",
-   "source_detail": "浅草ビューホテル 公式サイト https://www.viewhotels.co.jp/asakusa/access/／住所「〒111-8765 東京都台東区西浅草3-17-1」／公式情報の住所を国土地理院の住所検索で座標にした"
+   "source_detail": "浅草ビューホテル 公式サイト https://www.viewhotels.co.jp/asakusa/access/／住所「〒111-8765 東京都台東区西浅草3-17-1」／公式情報の住所を国土地理院の住所検索で座標にした",
+   "description": "浅草の老舗ホテル。高層階から隅田川が見えます。"
   },
   {
    "id": "sp_069",
@@ -608,7 +676,8 @@
    "lat": 35.707405,
    "lon": 139.77446,
    "source": "official_address",
-   "source_detail": "株式会社吉池 公式サイト https://www.yoshiike-group.co.jp/group_profile.html／住所「〒110-0005 東京都台東区上野3-27-12」／公式情報の住所を国土地理院の住所検索で座標にした（公式の店名は「吉池本店」）"
+   "source_detail": "株式会社吉池 公式サイト https://www.yoshiike-group.co.jp/group_profile.html／住所「〒110-0005 東京都台東区上野3-27-12」／公式情報の住所を国土地理院の住所検索で座標にした（公式の店名は「吉池本店」）",
+   "description": "鮮魚で知られる老舗スーパー。御徒町の名店です。"
   }
  ]
 }
