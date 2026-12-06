@@ -1,6 +1,6 @@
 {
  "format_version": 1,
- "version": "2026-12-07",
+ "version": "2026-12-08",
  "categories": [
   {
    "id": "temple",
@@ -499,7 +499,7 @@
    "lat": 35.724933,
    "lon": 139.776224,
    "source": "taito_od",
-   "description": "根岸にある子規ゆかりの堂。子規庵の近くです。"
+   "description": "昭和の落語家・初代林家三平の自宅を活用した記念館で、その笑いの精神や足跡に触れられる施設です。"
   },
   {
    "id": "sp_052",
