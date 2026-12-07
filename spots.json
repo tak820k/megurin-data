@@ -1,42 +1,50 @@
 {
  "format_version": 1,
- "version": "2026-12-09",
+ "version": "2026-12-10",
  "categories": [
   {
    "id": "temple",
-   "name": "寺社"
+   "name": "寺社",
+   "name_en": "Temples & Shrines"
   },
   {
    "id": "museum",
-   "name": "博物館・美術館"
+   "name": "博物館・美術館",
+   "name_en": "Museums & Galleries"
   },
   {
    "id": "park",
-   "name": "公園・庭園"
+   "name": "公園・庭園",
+   "name_en": "Parks & Gardens"
   },
   {
    "id": "historic",
-   "name": "史跡・文化財"
+   "name": "史跡・文化財",
+   "name_en": "Historic Sites"
   },
   {
    "id": "town",
-   "name": "商店街・遊び場"
+   "name": "商店街・遊び場",
+   "name_en": "Shopping & Fun"
   },
   {
    "id": "facility",
-   "name": "公共施設"
+   "name": "公共施設",
+   "name_en": "Public Facilities"
   }
  ],
  "sources": [
   {
    "id": "taito_od",
    "name": "台東区オープンデータ「施設地図情報」",
+   "name_en": "Taito City Open Data: Facility Map Information",
    "url": "https://www.city.taito.lg.jp/kusei/online/opendata/seikatu/shisethutizujouhou.html",
    "license": "CC BY 4.0"
   },
   {
    "id": "official_address",
    "name": "各施設の公式情報の住所（座標は国土地理院の検索による）",
+   "name_en": "Addresses published by each facility (coordinates looked up with the Geospatial Information Authority of Japan)",
    "url": "https://msearch.gsi.go.jp/",
    "license": ""
   }
@@ -49,7 +57,9 @@
    "lat": 35.714675,
    "lon": 139.796823,
    "source": "taito_od",
-   "description": "東京最古のお寺。本堂と五重塔があり、仲見世通りから参拝できます。"
+   "description": "東京最古のお寺。本堂と五重塔があり、仲見世通りから参拝できます。",
+   "name_en": "Senso-ji Temple",
+   "description_en": "Tokyo's oldest temple, with a main hall and five-story pagoda, reached through the Nakamise shopping street."
   },
   {
    "id": "sp_002",
@@ -58,7 +68,9 @@
    "lat": 35.711205,
    "lon": 139.796383,
    "source": "taito_od",
-   "description": "浅草寺の表門。「風雷神門」が正式名で、大提灯が浅草の象徴です。"
+   "description": "浅草寺の表門。「風雷神門」が正式名で、大提灯が浅草の象徴です。",
+   "name_en": "Kaminarimon Gate",
+   "description_en": "The front gate of Senso-ji. Its giant lantern is the symbol of Asakusa."
   },
   {
    "id": "sp_003",
@@ -67,7 +79,9 @@
    "lat": 35.722414,
    "lon": 139.792013,
    "source": "taito_od",
-   "description": "酉の市で知られる神社。熊手を授かる参拝者でにぎわいます。"
+   "description": "酉の市で知られる神社。熊手を授かる参拝者でにぎわいます。",
+   "name_en": "Washi Shrine",
+   "description_en": "A shrine famous for the Tori-no-Ichi festival, where lucky rakes are sold."
   },
   {
    "id": "sp_004",
@@ -76,7 +90,9 @@
    "lat": 35.725623,
    "lon": 139.792823,
    "source": "taito_od",
-   "description": "作家・樋口一葉の資料を展示する記念館。2004年発行の五千円札の肖像でも知られます。"
+   "description": "作家・樋口一葉の資料を展示する記念館。2004年発行の五千円札の肖像でも知られます。",
+   "name_en": "Ichiyo Memorial Museum",
+   "description_en": "A museum about the writer Ichiyo Higuchi, whose portrait appeared on the 5,000-yen note issued in 2004."
   },
   {
    "id": "sp_005",
@@ -85,7 +101,9 @@
    "lat": 35.717064,
    "lon": 139.775105,
    "source": "taito_od",
-   "description": "博物館や動物園、桜並木がある広い公園。上野の文化の中心です。"
+   "description": "博物館や動物園、桜並木がある広い公園。上野の文化の中心です。",
+   "name_en": "Ueno Park",
+   "description_en": "A large park with museums, a zoo and cherry trees, the cultural heart of Ueno."
   },
   {
    "id": "sp_006",
@@ -94,7 +112,9 @@
    "lat": 35.712634,
    "lon": 139.779715,
    "source": "taito_od",
-   "description": "台東区の行政の中心。区の手続きの窓口があります。"
+   "description": "台東区の行政の中心。区の手続きの窓口があります。",
+   "name_en": "Taito City Office",
+   "description_en": "The administrative center of Taito City, with service counters for residents."
   },
   {
    "id": "sp_007",
@@ -103,7 +123,9 @@
    "lat": 35.717234,
    "lon": 139.789904,
    "source": "taito_od",
-   "description": "台東区立の中央図書館。本や資料の閲覧・貸出ができます。"
+   "description": "台東区立の中央図書館。本や資料の閲覧・貸出ができます。",
+   "name_en": "Central Library",
+   "description_en": "Taito City's central library, where you can read and borrow books."
   },
   {
    "id": "sp_008",
@@ -112,7 +134,9 @@
    "lat": 35.701986,
    "lon": 139.785695,
    "source": "taito_od",
-   "description": "鳥越祭で知られる神社。重い神輿が有名です。"
+   "description": "鳥越祭で知られる神社。重い神輿が有名です。",
+   "name_en": "Torigoe Shrine",
+   "description_en": "A shrine known for the Torigoe Festival and its very heavy portable shrine."
   },
   {
    "id": "sp_009",
@@ -121,7 +145,9 @@
    "lat": 35.715145,
    "lon": 139.802922,
    "source": "taito_od",
-   "description": "隅田川沿いの公園。桜の名所で、対岸に東京スカイツリーが見えます。"
+   "description": "隅田川沿いの公園。桜の名所で、対岸に東京スカイツリーが見えます。",
+   "name_en": "Sumida Park",
+   "description_en": "A riverside park famous for cherry blossoms, with a view of Tokyo Skytree across the river."
   },
   {
    "id": "sp_010",
@@ -130,7 +156,9 @@
    "lat": 35.699456,
    "lon": 139.783475,
    "source": "taito_od",
-   "description": "浅草橋にある区民館。地域の集まりや講座に使われます。"
+   "description": "浅草橋にある区民館。地域の集まりや講座に使われます。",
+   "name_en": "Asakusabashi Community Hall",
+   "description_en": "A community hall in Asakusabashi used for local gatherings and classes."
   },
   {
    "id": "sp_011",
@@ -139,7 +167,9 @@
    "lat": 35.718804,
    "lon": 139.776534,
    "source": "taito_od",
-   "description": "日本最古の博物館。国宝や重要文化財を多く収蔵しています。"
+   "description": "日本最古の博物館。国宝や重要文化財を多く収蔵しています。",
+   "name_en": "Tokyo National Museum",
+   "description_en": "Japan's oldest museum, holding many National Treasures and Important Cultural Properties."
   },
   {
    "id": "sp_012",
@@ -148,7 +178,9 @@
    "lat": 35.716294,
    "lon": 139.776515,
    "source": "taito_od",
-   "description": "科学と自然の博物館。恐竜の骨格や動物の標本が人気です。"
+   "description": "科学と自然の博物館。恐竜の骨格や動物の標本が人気です。",
+   "name_en": "National Museum of Nature and Science",
+   "description_en": "A science museum popular for its dinosaur skeletons and animal specimens."
   },
   {
    "id": "sp_013",
@@ -157,7 +189,9 @@
    "lat": 35.715384,
    "lon": 139.775795,
    "source": "taito_od",
-   "description": "モネやロダンなど西洋美術を集めた美術館。前庭の彫刻も見どころです。"
+   "description": "モネやロダンなど西洋美術を集めた美術館。前庭の彫刻も見どころです。",
+   "name_en": "National Museum of Western Art",
+   "description_en": "A museum of Western art, including works by Monet and Rodin."
   },
   {
    "id": "sp_014",
@@ -166,7 +200,9 @@
    "lat": 35.717204,
    "lon": 139.772855,
    "source": "taito_od",
-   "description": "企画展や公募展が開かれる美術館。前川國男の設計の建物です。"
+   "description": "企画展や公募展が開かれる美術館。前川國男の設計の建物です。",
+   "name_en": "Tokyo Metropolitan Art Museum",
+   "description_en": "An art museum hosting special exhibitions and public shows, in a building designed by Kunio Maekawa."
   },
   {
    "id": "sp_015",
@@ -175,7 +211,9 @@
    "lat": 35.716151,
    "lon": 139.772495,
    "source": "taito_od",
-   "description": "日本最古の動物園。多くの動物たちに会えます。"
+   "description": "日本最古の動物園。多くの動物たちに会えます。",
+   "name_en": "Ueno Zoo",
+   "description_en": "Japan's oldest zoo, home to many kinds of animals."
   },
   {
    "id": "sp_016",
@@ -184,7 +222,9 @@
    "lat": 35.715314,
    "lon": 139.770695,
    "source": "taito_od",
-   "description": "徳川家康をまつる神社。金の社殿と牡丹苑で知られます。"
+   "description": "徳川家康をまつる神社。金の社殿と牡丹苑で知られます。",
+   "name_en": "Ueno Toshogu Shrine",
+   "description_en": "A shrine dedicated to Tokugawa Ieyasu, known for its golden shrine building and peony garden."
   },
   {
    "id": "sp_017",
@@ -193,7 +233,9 @@
    "lat": 35.721794,
    "lon": 139.774505,
    "source": "taito_od",
-   "description": "江戸城の鬼門にあたる上野に建てられ、のちに徳川将軍家の菩提寺となったお寺。"
+   "description": "江戸城の鬼門にあたる上野に建てられ、のちに徳川将軍家の菩提寺となったお寺。",
+   "name_en": "Kaneiji Temple",
+   "description_en": "Built in Ueno to guard Edo Castle's unlucky northeast direction, it later became the Tokugawa family temple."
   },
   {
    "id": "sp_018",
@@ -202,7 +244,9 @@
    "lat": 35.726783,
    "lon": 139.768635,
    "source": "taito_od",
-   "description": "彫刻家・朝倉文夫のアトリエ兼住居を公開した美術館。"
+   "description": "彫刻家・朝倉文夫のアトリエ兼住居を公開した美術館。",
+   "name_en": "Asakura Museum of Sculpture",
+   "description_en": "The studio and home of sculptor Fumio Asakura, now open as a museum."
   },
   {
    "id": "sp_019",
@@ -211,7 +255,9 @@
    "lat": 35.724643,
    "lon": 139.776294,
    "source": "taito_od",
-   "description": "書の歴史を伝える博物館。中国と日本の名品を収蔵します。"
+   "description": "書の歴史を伝える博物館。中国と日本の名品を収蔵します。",
+   "name_en": "Shodo Museum",
+   "description_en": "A museum of calligraphy, with masterpieces from China and Japan."
   },
   {
    "id": "sp_020",
@@ -220,7 +266,9 @@
    "lat": 35.710254,
    "lon": 139.772715,
    "source": "taito_od",
-   "description": "昭和30年代の下町の町並みを再現し、暮らしの道具や地域の歴史を紹介する博物館です。"
+   "description": "昭和30年代の下町の町並みを再現し、暮らしの道具や地域の歴史を紹介する博物館です。",
+   "name_en": "Shitamachi Museum",
+   "description_en": "A museum recreating a downtown Tokyo street of the 1950s-60s, showing tools of daily life and local history."
   },
   {
    "id": "sp_021",
@@ -229,7 +277,9 @@
    "lat": 35.719474,
    "lon": 139.773825,
    "source": "taito_od",
-   "description": "子どもの本専門の図書館。明治時代の建物を改修した白い建物です。"
+   "description": "子どもの本専門の図書館。明治時代の建物を改修した白い建物です。",
+   "name_en": "International Library of Children's Literature",
+   "description_en": "A library specializing in children's books, in a renovated Meiji-era building."
   },
   {
    "id": "sp_022",
@@ -238,7 +288,9 @@
    "lat": 35.718814,
    "lon": 139.773345,
    "source": "taito_od",
-   "description": "洋画家・黒田清輝の油彩画や素描を展示する記念館。代表作『湖畔』などは特別室で年3回、各2週間公開されます。"
+   "description": "洋画家・黒田清輝の油彩画や素描を展示する記念館。代表作『湖畔』などは特別室で年3回、各2週間公開されます。",
+   "name_en": "Kuroda Memorial Hall",
+   "description_en": "A memorial hall showing oil paintings and drawings by Seiki Kuroda. Works such as 'Lakeside' are shown in a special room three times a year, two weeks each."
   },
   {
    "id": "sp_023",
@@ -247,7 +299,9 @@
    "lat": 35.718064,
    "lon": 139.773115,
    "source": "taito_od",
-   "description": "日本最古の洋式音楽ホール。国の重要文化財です。"
+   "description": "日本最古の洋式音楽ホール。国の重要文化財です。",
+   "name_en": "Sogakudo Concert Hall",
+   "description_en": "Japan's oldest Western-style concert hall, an Important Cultural Property."
   },
   {
    "id": "sp_024",
@@ -256,7 +310,9 @@
    "lat": 35.712204,
    "lon": 139.768275,
    "source": "taito_od",
-   "description": "日本画家・横山大観の住居兼アトリエを公開した記念館。"
+   "description": "日本画家・横山大観の住居兼アトリエを公開した記念館。",
+   "name_en": "Yokoyama Taikan Memorial Hall",
+   "description_en": "The home and studio of Japanese painter Taikan Yokoyama, open to the public."
   },
   {
    "id": "sp_025",
@@ -265,7 +321,9 @@
    "lat": 35.724483,
    "lon": 139.776384,
    "source": "taito_od",
-   "description": "俳人・正岡子規が晩年を過ごした住まい。庭に面した書斎があります。"
+   "description": "俳人・正岡子規が晩年を過ごした住まい。庭に面した書斎があります。",
+   "name_en": "Shikian",
+   "description_en": "The house where haiku poet Shiki Masaoka spent his last years."
   },
   {
    "id": "sp_026",
@@ -274,7 +332,9 @@
    "lat": 35.715055,
    "lon": 139.797523,
    "source": "taito_od",
-   "description": "浅草寺のそばにある神社。三社祭で知られます。"
+   "description": "浅草寺のそばにある神社。三社祭で知られます。",
+   "name_en": "Asakusa Shrine",
+   "description_en": "A shrine next to Senso-ji, known for the Sanja Festival."
   },
   {
    "id": "sp_027",
@@ -283,7 +343,9 @@
    "lat": 35.717315,
    "lon": 139.803033,
    "source": "taito_od",
-   "description": "大根をお供えするお寺。隅田川と東京スカイツリーが見えます。"
+   "description": "大根をお供えするお寺。隅田川と東京スカイツリーが見えます。",
+   "name_en": "Matsuchiyama Shoden",
+   "description_en": "A temple where daikon radishes are offered. The Sumida River and Tokyo Skytree can be seen from here."
   },
   {
    "id": "sp_028",
@@ -292,7 +354,9 @@
    "lat": 35.722004,
    "lon": 139.783664,
    "source": "taito_od",
-   "description": "小野篁をまつる入谷の神社。学芸や仕事の神として親しまれ、境内には富士塚があります。"
+   "description": "小野篁をまつる入谷の神社。学芸や仕事の神として親しまれ、境内には富士塚があります。",
+   "name_en": "Onoterusaki Shrine",
+   "description_en": "A shrine in Iriya dedicated to Ono no Takamura, loved as a god of learning and work, with a miniature Mt. Fuji mound in the grounds."
   },
   {
    "id": "sp_029",
@@ -301,7 +365,9 @@
    "lat": 35.710745,
    "lon": 139.781295,
    "source": "taito_od",
-   "description": "都内最古の稲荷神社と伝わります。時期によって、パンダをあしらった限定御朱印が授与されます。"
+   "description": "都内最古の稲荷神社と伝わります。時期によって、パンダをあしらった限定御朱印が授与されます。",
+   "name_en": "Shitaya Shrine",
+   "description_en": "Said to be the oldest Inari shrine in Tokyo. Limited-edition panda goshuin stamps are sometimes offered."
   },
   {
    "id": "sp_030",
@@ -310,7 +376,9 @@
    "lat": 35.719754,
    "lon": 139.782834,
    "source": "taito_od",
-   "description": "朝顔市で知られるお寺。「恐れ入谷の鬼子母神」の語呂でも有名です。"
+   "description": "朝顔市で知られるお寺。「恐れ入谷の鬼子母神」の語呂でも有名です。",
+   "name_en": "Iriya Kishibojin",
+   "description_en": "A temple known for its morning glory fair."
   },
   {
    "id": "sp_031",
@@ -319,7 +387,9 @@
    "lat": 35.71065,
    "lon": 139.796535,
    "source": "taito_od",
-   "description": "雷門の向かいにある観光案内所。8階の展望テラスから浅草が見渡せます。"
+   "description": "雷門の向かいにある観光案内所。8階の展望テラスから浅草が見渡せます。",
+   "name_en": "Asakusa Culture Tourist Information Center",
+   "description_en": "A tourist information center across from Kaminarimon. The 8th-floor terrace overlooks Asakusa."
   },
   {
    "id": "sp_032",
@@ -328,7 +398,9 @@
    "lat": 35.712074,
    "lon": 139.771275,
    "source": "taito_od",
-   "description": "不忍池の中の島にあるお堂。びわ湖の竹生島を模して作られました。"
+   "description": "不忍池の中の島にあるお堂。びわ湖の竹生島を模して作られました。",
+   "name_en": "Shinobazu Bentendo Temple",
+   "description_en": "A temple on an island in Shinobazu Pond, modeled on Chikubu Island in Lake Biwa."
   },
   {
    "id": "sp_033",
@@ -337,7 +409,9 @@
    "lat": 35.714444,
    "lon": 139.772765,
    "source": "taito_od",
-   "description": "関東大震災で頭部が落ちた大仏。「これ以上落ちない」で合格祈願に人気です。"
+   "description": "関東大震災で頭部が落ちた大仏。「これ以上落ちない」で合格祈願に人気です。",
+   "name_en": "Ueno Great Buddha",
+   "description_en": "A Buddha statue whose head fell in the 1923 earthquake. Students pray here because it 'cannot fall any further'."
   },
   {
    "id": "sp_034",
@@ -346,7 +420,9 @@
    "lat": 35.712654,
    "lon": 139.773555,
    "source": "taito_od",
-   "description": "京都の清水寺を模したお堂。「月の松」から弁天堂が見えます。"
+   "description": "京都の清水寺を模したお堂。「月の松」から弁天堂が見えます。",
+   "name_en": "Kiyomizu Kannon Temple",
+   "description_en": "A temple modeled on Kiyomizu-dera in Kyoto, with a view of Bentendo through the 'Moon Pine'."
   },
   {
    "id": "sp_035",
@@ -355,7 +431,9 @@
    "lat": 35.711624,
    "lon": 139.774005,
    "source": "taito_od",
-   "description": "上野のシンボルの銅像。愛犬ツンと一緒の姿です。"
+   "description": "上野のシンボルの銅像。愛犬ツンと一緒の姿です。",
+   "name_en": "Statue of Saigo Takamori",
+   "description_en": "The bronze statue that is a symbol of Ueno, shown with his dog Tsun."
   },
   {
    "id": "sp_036",
@@ -364,7 +442,9 @@
    "lat": 35.715704,
    "lon": 139.771765,
    "source": "taito_od",
-   "description": "国の重要文化財に指定された五重塔。上野動物園の開園時間に見学できます。"
+   "description": "国の重要文化財に指定された五重塔。上野動物園の開園時間に見学できます。",
+   "name_en": "Former Kaneiji Five-Story Pagoda",
+   "description_en": "A five-story pagoda designated an Important Cultural Property. It can be viewed during Ueno Zoo's opening hours."
   },
   {
    "id": "sp_037",
@@ -373,7 +453,9 @@
    "lat": 35.718704,
    "lon": 139.775295,
    "source": "taito_od",
-   "description": "東京国立博物館にある明治時代の洋風建築で、国の重要文化財です。特別展やイベント開催時に公開されます。"
+   "description": "東京国立博物館にある明治時代の洋風建築で、国の重要文化財です。特別展やイベント開催時に公開されます。",
+   "name_en": "Hyokeikan",
+   "description_en": "A Meiji-era Western-style building of the Tokyo National Museum, an Important Cultural Property. It opens for special exhibitions and events."
   },
   {
    "id": "sp_038",
@@ -382,7 +464,9 @@
    "lat": 35.713295,
    "lon": 139.795363,
    "source": "taito_od",
-   "description": "浅草寺の本坊。江戸時代初期に造られたとされる庭園は国の名勝で、通常は非公開です。"
+   "description": "浅草寺の本坊。江戸時代初期に造られたとされる庭園は国の名勝で、通常は非公開です。",
+   "name_en": "Denboin",
+   "description_en": "The head priest's residence of Senso-ji. Its garden, said to date from the early Edo period, is a national Place of Scenic Beauty and is usually closed to the public."
   },
   {
    "id": "sp_039",
@@ -391,7 +475,9 @@
    "lat": 35.719194,
    "lon": 139.798313,
    "source": "taito_od",
-   "description": "富士信仰に由来し、「お富士さん」と親しまれる神社。初夏の植木市で知られます。"
+   "description": "富士信仰に由来し、「お富士さん」と親しまれる神社。初夏の植木市で知られます。",
+   "name_en": "Asakusa Fuji Sengen Shrine",
+   "description_en": "A shrine rooted in Mt. Fuji worship, affectionately called 'Ofuji-san' and known for its early-summer plant fair."
   },
   {
    "id": "sp_040",
@@ -400,7 +486,9 @@
    "lat": 35.711715,
    "lon": 139.789554,
    "source": "taito_od",
-   "description": "西浅草一丁目、田原町駅近くにある、大きな本堂を持つお寺。"
+   "description": "西浅草一丁目、田原町駅近くにある、大きな本堂を持つお寺。",
+   "name_en": "Higashi Hongan-ji Temple",
+   "description_en": "A temple with a large main hall in Nishi-Asakusa 1-chome, near Tawaramachi Station."
   },
   {
    "id": "sp_041",
@@ -409,7 +497,9 @@
    "lat": 35.715334,
    "lon": 139.786504,
    "source": "taito_od",
-   "description": "河童が水はけ工事を手伝ったという伝説が残るお寺。「かっぱ寺」の名で親しまれています。"
+   "description": "河童が水はけ工事を手伝ったという伝説が残るお寺。「かっぱ寺」の名で親しまれています。",
+   "name_en": "Sogen-ji Temple (Kappa-dera)",
+   "description_en": "A temple with a legend that kappa river spirits helped with drainage work, affectionately called 'Kappa-dera'."
   },
   {
    "id": "sp_042",
@@ -418,7 +508,9 @@
    "lat": 35.724233,
    "lon": 139.791943,
    "source": "taito_od",
-   "description": "航空安全の守り神として知られるお寺。"
+   "description": "航空安全の守り神として知られるお寺。",
+   "name_en": "Tobifudo (Shobo-in Temple)",
+   "description_en": "A temple known as a guardian of aviation safety."
   },
   {
    "id": "sp_043",
@@ -427,7 +519,9 @@
    "lat": 35.724074,
    "lon": 139.800293,
    "source": "taito_od",
-   "description": "江戸六地蔵のひとつをまつるお寺。"
+   "description": "江戸六地蔵のひとつをまつるお寺。",
+   "name_en": "Edo Rokujizo (Tozen-ji Temple)",
+   "description_en": "A temple enshrining one of the six Jizo statues of Edo."
   },
   {
    "id": "sp_044",
@@ -436,7 +530,9 @@
    "lat": 35.726373,
    "lon": 139.766555,
    "source": "taito_od",
-   "description": "美術教育者・岡倉天心の屋敷跡の公園。"
+   "description": "美術教育者・岡倉天心の屋敷跡の公園。",
+   "name_en": "Okakura Tenshin Memorial Park",
+   "description_en": "A park on the site of the home of art educator Tenshin Okakura."
   },
   {
    "id": "sp_045",
@@ -445,7 +541,9 @@
    "lat": 35.719234,
    "lon": 139.771725,
    "source": "taito_od",
-   "description": "東京藝術大学の美術館。卒業制作展なども開かれます。"
+   "description": "東京藝術大学の美術館。卒業制作展なども開かれます。",
+   "name_en": "The University Art Museum",
+   "description_en": "The art museum of Tokyo University of the Arts, also hosting graduation exhibitions."
   },
   {
    "id": "sp_046",
@@ -454,7 +552,9 @@
    "lat": 35.712624,
    "lon": 139.774825,
    "source": "taito_od",
-   "description": "上野公園の入口にある美術館。企画展が中心です。"
+   "description": "上野公園の入口にある美術館。企画展が中心です。",
+   "name_en": "Ueno Royal Museum",
+   "description_en": "An art museum at the entrance of Ueno Park, mainly hosting special exhibitions."
   },
   {
    "id": "sp_047",
@@ -463,7 +563,9 @@
    "lat": 35.721243,
    "lon": 139.766345,
    "source": "taito_od",
-   "description": "江戸時代の和時計などを集めた小さな博物館。"
+   "description": "江戸時代の和時計などを集めた小さな博物館。",
+   "name_en": "Daimyo Clock Museum",
+   "description_en": "A small museum of Japanese clocks from the Edo period and other timepieces."
   },
   {
    "id": "sp_048",
@@ -472,7 +574,9 @@
    "lat": 35.716274,
    "lon": 139.793863,
    "source": "taito_od",
-   "description": "台東区の伝統工芸品を展示・実演する施設。"
+   "description": "台東区の伝統工芸品を展示・実演する施設。",
+   "name_en": "Edo Taito Traditional Crafts Center",
+   "description_en": "A facility exhibiting and demonstrating traditional crafts of Taito City."
   },
   {
    "id": "sp_049",
@@ -481,7 +585,9 @@
    "lat": 35.708045,
    "lon": 139.795301,
    "source": "taito_od",
-   "description": "世界各地のカバンを集めた博物館。"
+   "description": "世界各地のカバンを集めた博物館。",
+   "name_en": "World Bag Museum",
+   "description_en": "A museum of bags from around the world."
   },
   {
    "id": "sp_050",
@@ -490,7 +596,9 @@
    "lat": 35.721323,
    "lon": 139.770875,
    "source": "taito_od",
-   "description": "谷中にあった酒屋を移築した建物。酒の量り売りに使った道具などを展示しています。"
+   "description": "谷中にあった酒屋を移築した建物。酒の量り売りに使った道具などを展示しています。",
+   "name_en": "Former Yoshidaya Liquor Store",
+   "description_en": "A relocated liquor store building from Yanaka, displaying tools once used to sell sake by measure."
   },
   {
    "id": "sp_051",
@@ -499,7 +607,9 @@
    "lat": 35.724933,
    "lon": 139.776224,
    "source": "taito_od",
-   "description": "昭和の落語家・初代林家三平の自宅を活用した記念館で、その笑いの精神や足跡に触れられる施設です。"
+   "description": "昭和の落語家・初代林家三平の自宅を活用した記念館で、その笑いの精神や足跡に触れられる施設です。",
+   "name_en": "Negishi Sanpeido",
+   "description_en": "A memorial hall in the former home of Sanpei Hayashiya I, the Showa-era rakugo storyteller, where visitors can discover his spirit of laughter and his legacy."
   },
   {
    "id": "sp_052",
@@ -508,7 +618,9 @@
    "lat": 35.714244,
    "lon": 139.775305,
    "source": "taito_od",
-   "description": "オペラやバレエ、クラシック音楽の公演が開かれるホール。大規模改修のため休館中です。休館は2028年度中までの予定です。"
+   "description": "オペラやバレエ、クラシック音楽の公演が開かれるホール。大規模改修のため休館中です。休館は2028年度中までの予定です。",
+   "name_en": "Tokyo Bunka Kaikan",
+   "description_en": "A concert hall for opera, ballet and classical music. It is currently closed for major renovation, until the end of fiscal 2028."
   },
   {
    "id": "sp_053",
@@ -517,7 +629,9 @@
    "lat": 35.712615,
    "lon": 139.795113,
    "source": "taito_od",
-   "description": "演芸や公演が開かれるホール。浅草の文化拠点です。"
+   "description": "演芸や公演が開かれるホール。浅草の文化拠点です。",
+   "name_en": "Asakusa Public Hall",
+   "description_en": "A hall for performances and shows, a cultural hub of Asakusa."
   },
   {
    "id": "sp_054",
@@ -527,7 +641,9 @@
    "lon": 139.769687,
    "source": "official_address",
    "source_detail": "台東区公式観光情報サイト TAITOおでかけナビ https://t-navi.city.taito.lg.jp/spot/1035／住所「〒110-0007 東京都台東区上野公園5-20」／住所の街区が広く池から離れるため、座標は国土地理院の地名検索「不忍池」の位置を使った",
-   "description": "夏にハスの花が咲く大きな池。ボートも楽しめます。"
+   "description": "夏にハスの花が咲く大きな池。ボートも楽しめます。",
+   "name_en": "Shinobazu Pond",
+   "description_en": "A large pond covered with lotus flowers in summer. Boats can be rented."
   },
   {
    "id": "sp_055",
@@ -537,7 +653,9 @@
    "lon": 139.774872,
    "source": "official_address",
    "source_detail": "台東区公式観光情報サイト TAITOおでかけナビ https://t-navi.city.taito.lg.jp/spot/1033／住所「〒110-0005 東京都台東区上野6-10」／公式情報の住所を国土地理院の住所検索で座標にした",
-   "description": "上野と御徒町の間のにぎやかな商店街。食品や衣料が安く買えます。"
+   "description": "上野と御徒町の間のにぎやかな商店街。食品や衣料が安く買えます。",
+   "name_en": "Ameyoko Shopping Street",
+   "description_en": "A lively shopping street between Ueno and Okachimachi, with bargain food and clothing."
   },
   {
    "id": "sp_056",
@@ -547,7 +665,9 @@
    "lon": 139.792068,
    "source": "official_address",
    "source_detail": "藏前神社 公式ホームページ https://kuramaejinja.tokyo/／住所「〒111-0051 東京都台東区蔵前3-14-11」／公式情報の住所を国土地理院の住所検索で座標にした",
-   "description": "蔵前にある神社。江戸時代から続く地元の守り神です。"
+   "description": "蔵前にある神社。江戸時代から続く地元の守り神です。",
+   "name_en": "Kuramae Shrine",
+   "description_en": "A local guardian shrine in Kuramae, dating from the Edo period."
   },
   {
    "id": "sp_057",
@@ -557,7 +677,9 @@
    "lon": 139.768509,
    "source": "official_address",
    "source_detail": "東京都公園協会「公園へ行こう！」 https://www.tokyo-park.or.jp/park/kyu-iwasaki-tei/index.html／住所「東京都台東区池之端1-3-45」／公式情報の住所を国土地理院の住所検索で座標にした",
-   "description": "岩崎家の旧邸宅と庭園。ジョサイア・コンドル設計の洋館が見どころです。"
+   "description": "岩崎家の旧邸宅と庭園。ジョサイア・コンドル設計の洋館が見どころです。",
+   "name_en": "Former Iwasaki House Gardens",
+   "description_en": "The former residence of the Iwasaki family. The Western-style house designed by Josiah Conder is the highlight."
   },
   {
    "id": "sp_058",
@@ -567,7 +689,9 @@
    "lon": 139.794983,
    "source": "official_address",
    "source_detail": "浅草花やしき 公式サイト https://www.hanayashiki.net/／住所「〒111-0032 東京都台東区浅草2-28-1」／公式情報の住所を国土地理院の住所検索で座標にした",
-   "description": "日本最古の遊園地とされるレトロな遊園地。"
+   "description": "日本最古の遊園地とされるレトロな遊園地。",
+   "name_en": "Asakusa Hanayashiki",
+   "description_en": "A retro amusement park, said to be the oldest in Japan."
   },
   {
    "id": "sp_059",
@@ -577,7 +701,9 @@
    "lon": 139.788712,
    "source": "official_address",
    "source_detail": "東京合羽橋商店街振興組合 公式サイト https://www.kappabashi.or.jp/／住所「〒111-0036 東京都台東区松が谷3-18-2（東京合羽橋商店街振興組合）」／通り全体のため、組合の所在地の住所を国土地理院の住所検索で座標にした",
-   "description": "調理道具と食品サンプルが並ぶ問屋街。大きなコック像が目印です。"
+   "description": "調理道具と食品サンプルが並ぶ問屋街。大きなコック像が目印です。",
+   "name_en": "Kappabashi Kitchen Town",
+   "description_en": "A wholesale street of cooking tools and food samples, marked by a giant chef statue."
   },
   {
    "id": "sp_060",
@@ -587,7 +713,9 @@
    "lon": 139.770264,
    "source": "official_address",
    "source_detail": "東京都公園協会「TOKYO霊園さんぽ」 https://www.tokyo-park.or.jp/reien/yanaka/index.html／住所「〒110-0001 東京都台東区谷中7-5-24（谷中霊園管理所）」／霊園全体のため、管理所の住所を国土地理院の住所検索で座標にした",
-   "description": "徳川慶喜の墓所もある大きな霊園。桜並木でも知られます。"
+   "description": "徳川慶喜の墓所もある大きな霊園。桜並木でも知られます。",
+   "name_en": "Yanaka Cemetery",
+   "description_en": "A large cemetery with the grave of Tokugawa Yoshinobu, also known for its cherry tree avenue."
   },
   {
    "id": "sp_061",
@@ -597,7 +725,9 @@
    "lon": 139.804153,
    "source": "official_address",
    "source_detail": "台東区芸術文化財団（指定管理者）公式サイト https://www.taitogeibun.net/riverside/riyou/access/ ／台東区オープンデータ「スポーツ施設一覧」／住所「〒111-0024 東京都台東区今戸1-1-10」／公式情報の住所を国土地理院の住所検索で座標にした",
-   "description": "隅田川沿いの区立スポーツ施設。プールや体育館があります。"
+   "description": "隅田川沿いの区立スポーツ施設。プールや体育館があります。",
+   "name_en": "Taito Riverside Sports Center",
+   "description_en": "A city sports facility along the Sumida River, with a pool and gymnasium."
   },
   {
    "id": "sp_062",
@@ -607,7 +737,9 @@
    "lon": 139.793137,
    "source": "official_address",
    "source_detail": "浅草ROX 公式サイト https://www.rox.co.jp/access/／住所「〒111-0032 東京都台東区浅草1-25-15」／公式情報の住所を国土地理院の住所検索で座標にした",
-   "description": "浅草の複合商業施設。ショッピングや食事が楽しめます。"
+   "description": "浅草の複合商業施設。ショッピングや食事が楽しめます。",
+   "name_en": "Asakusa ROX",
+   "description_en": "A shopping complex in Asakusa for shopping and dining."
   },
   {
    "id": "sp_063",
@@ -617,7 +749,9 @@
    "lon": 139.774506,
    "source": "official_address",
    "source_detail": "東京都産業労働局 公式観光案内サイト Tokyo Tourist Information https://tokyotouristinfo.com/detail/M0290／住所「〒110-0005 東京都台東区上野4-10-10」／公式情報の住所を国土地理院の住所検索で座標にした",
-   "description": "上野駅前の大型家電量販店。"
+   "description": "上野駅前の大型家電量販店。",
+   "name_en": "Yodobashi Camera Multimedia Ueno",
+   "description_en": "A large electronics store in front of Ueno Station."
   },
   {
    "id": "sp_064",
@@ -627,7 +761,9 @@
    "lon": 139.773193,
    "source": "official_address",
    "source_detail": "松坂屋上野店 公式サイト https://www.matsuzakaya.co.jp/ueno/access.html／住所「〒110-8503 東京都台東区上野3-29-5」／公式情報の住所を国土地理院の住所検索で座標にした",
-   "description": "上野の老舗百貨店。パンダグッズでも知られます。"
+   "description": "上野の老舗百貨店。パンダグッズでも知られます。",
+   "name_en": "Matsuzakaya Ueno",
+   "description_en": "A long-established department store in Ueno, also known for panda goods."
   },
   {
    "id": "sp_065",
@@ -637,7 +773,9 @@
    "lon": 139.773788,
    "source": "official_address",
    "source_detail": "モンベル 公式サイト 店舗情報 https://store.montbell.jp/search/shopinfo/?shop_no=678541／住所「〒110-0005 東京都台東区上野3-22-6 コムテラス御徒町」／公式情報の住所を国土地理院の住所検索で座標にした（公式の店名は「上野店」ではなく「御徒町店」）",
-   "description": "アウトドア用品の大型店。登山用品がそろいます。"
+   "description": "アウトドア用品の大型店。登山用品がそろいます。",
+   "name_en": "Montbell Okachimachi",
+   "description_en": "A large outdoor goods store with a full range of mountain gear."
   },
   {
    "id": "sp_066",
@@ -647,7 +785,9 @@
    "lon": 139.776505,
    "source": "official_address",
    "source_detail": "多慶屋 公式サイト https://www.takeya.co.jp/shop/access/／住所「東京都台東区台東4-33-2」／公式情報の住所を国土地理院の住所検索で座標にした",
-   "description": "紫色のビルが目印のディスカウントストア。"
+   "description": "紫色のビルが目印のディスカウントストア。",
+   "name_en": "Takeya",
+   "description_en": "A discount store marked by its purple building."
   },
   {
    "id": "sp_067",
@@ -657,7 +797,9 @@
    "lon": 139.772964,
    "source": "official_address",
    "source_detail": "株式会社パルコ 公式サイト ONLINE PARCO 店舗ページ https://online.parco.jp/shop/top/parcoya-ueno/／住所「東京都台東区上野3-24-6（上野フロンティアタワー）」／公式情報の住所を国土地理院の住所検索で座標にした",
-   "description": "JR御徒町駅近くの商業施設。ショップやレストランが入っています。"
+   "description": "JR御徒町駅近くの商業施設。ショップやレストランが入っています。",
+   "name_en": "PARCO_ya Ueno",
+   "description_en": "A shopping complex near JR Okachimachi Station, with shops and restaurants."
   },
   {
    "id": "sp_068",
@@ -667,7 +809,9 @@
    "lon": 139.792282,
    "source": "official_address",
    "source_detail": "浅草ビューホテル 公式サイト https://www.viewhotels.co.jp/asakusa/access/／住所「〒111-8765 東京都台東区西浅草3-17-1」／公式情報の住所を国土地理院の住所検索で座標にした",
-   "description": "浅草の老舗ホテル。高層階から隅田川が見えます。"
+   "description": "浅草の老舗ホテル。高層階から隅田川が見えます。",
+   "name_en": "Asakusa View Hotel",
+   "description_en": "A long-established hotel in Asakusa, with views of the Sumida River from the upper floors."
   },
   {
    "id": "sp_069",
@@ -677,7 +821,9 @@
    "lon": 139.77446,
    "source": "official_address",
    "source_detail": "株式会社吉池 公式サイト https://www.yoshiike-group.co.jp/group_profile.html／住所「〒110-0005 東京都台東区上野3-27-12」／公式情報の住所を国土地理院の住所検索で座標にした（公式の店名は「吉池本店」）",
-   "description": "鮮魚で知られる老舗スーパー。御徒町の名店です。"
+   "description": "鮮魚で知られる老舗スーパー。御徒町の名店です。",
+   "name_en": "Yoshiike Main Store",
+   "description_en": "A long-established supermarket in Okachimachi, known for fresh fish."
   }
  ]
 }

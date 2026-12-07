@@ -1,11 +1,12 @@
 {
  "format_version": 1,
- "version": "2026-12-09",
+ "version": "2026-12-10",
  "fare": {
   "adult": 100,
   "child": 100,
   "day_pass": 300,
-  "note": "1日乗車券300円。乗継券は指定地点のみ無料・当日限り・各路線1回限り"
+  "note": "1日乗車券300円。乗継券は指定地点のみ無料・当日限り・各路線1回限り",
+  "note_en": "One-day pass 300 yen. Free transfer only at the designated stops, same day only, once per route."
  },
  "routes": {
   "minami": {
@@ -19,6 +20,13 @@
      "△": "田原町止まり",
      "☆": "JR浅草橋駅北止まり",
      "●": "台東病院止まり"
+    },
+    "name_en": "Minami Megurin",
+    "operator_en": "Hitachi Jidosha Kotsu",
+    "legend_en": {
+     "△": "Terminates at Tawaramachi Station",
+     "☆": "Terminates at Asakusabashi Station North",
+     "●": "Terminates at Taito Hospital"
     }
    },
    "stops": [
@@ -29,7 +37,8 @@
      "lat": 35.712004,
      "lon": 139.778495,
      "offset_min": 0,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ueno Station"
     },
     {
      "bscd": "002",
@@ -38,7 +47,8 @@
      "lat": 35.710015,
      "lon": 139.778575,
      "offset_min": 4,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Eiju General Hospital"
     },
     {
      "bscd": "003",
@@ -47,7 +57,8 @@
      "lat": 35.707505,
      "lon": 139.778305,
      "offset_min": 6,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Okachimachi"
     },
     {
      "bscd": "004",
@@ -56,7 +67,8 @@
      "lat": 35.706965,
      "lon": 139.780005,
      "offset_min": 7,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Shin-Okachimachi Station"
     },
     {
      "bscd": "005",
@@ -65,7 +77,8 @@
      "lat": 35.704675,
      "lon": 139.779745,
      "offset_min": 8,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Taito 3-chome"
     },
     {
      "bscd": "006",
@@ -74,7 +87,8 @@
      "lat": 35.701476,
      "lon": 139.779345,
      "offset_min": 10,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Taito District Center"
     },
     {
      "bscd": "007",
@@ -83,7 +97,8 @@
      "lat": 35.700306,
      "lon": 139.779875,
      "offset_min": 12,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Mitsui Memorial Hospital"
     },
     {
      "bscd": "008",
@@ -92,7 +107,8 @@
      "lat": 35.699076,
      "lon": 139.782165,
      "offset_min": 14,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ryuhoku Sports Plaza"
     },
     {
      "bscd": "009",
@@ -101,7 +117,8 @@
      "lat": 35.698886,
      "lon": 139.784435,
      "offset_min": 16,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Asakusabashi Station North"
     },
     {
      "bscd": "010",
@@ -110,7 +127,8 @@
      "lat": 35.698235,
      "lon": 139.787748,
      "offset_min": 19,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Yanagibashi Chuo-dori Ave."
     },
     {
      "bscd": "011",
@@ -119,7 +137,8 @@
      "lat": 35.699357,
      "lon": 139.790145,
      "offset_min": 20,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Yanagibashi Annex Entrance"
     },
     {
      "bscd": "012",
@@ -128,7 +147,8 @@
      "lat": 35.701796,
      "lon": 139.785895,
      "offset_min": 24,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Torigoe Shrine"
     },
     {
      "bscd": "013",
@@ -137,7 +157,8 @@
      "lat": 35.703096,
      "lon": 139.787845,
      "offset_min": 26,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Himawari Environment Center Entrance"
     },
     {
      "bscd": "014",
@@ -146,7 +167,8 @@
      "lat": 35.705775,
      "lon": 139.787925,
      "offset_min": 27,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Misuji Senior Welfare Center East"
     },
     {
      "bscd": "015",
@@ -155,7 +177,8 @@
      "lat": 35.706425,
      "lon": 139.788475,
      "offset_min": 28,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Nanbu Residents' Office"
     },
     {
      "bscd": "016",
@@ -164,7 +187,8 @@
      "lat": 35.706505,
      "lon": 139.790674,
      "offset_min": 29,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Oedo Line Kuramae Station"
     },
     {
      "bscd": "017",
@@ -173,7 +197,8 @@
      "lat": 35.709395,
      "lon": 139.791184,
      "offset_min": 31,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Tawaramachi Station"
     },
     {
      "bscd": "018",
@@ -182,7 +207,8 @@
      "lat": 35.711695,
      "lon": 139.791524,
      "offset_min": 36,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Asakusa Kikusui-dori Ave."
     },
     {
      "bscd": "019",
@@ -191,7 +217,8 @@
      "lat": 35.712205,
      "lon": 139.789044,
      "offset_min": 37,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Nishi-Asakusa"
     },
     {
      "bscd": "020",
@@ -200,7 +227,8 @@
      "lat": 35.710336,
      "lon": 139.78758,
      "offset_min": 39,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Kikuyabashi"
     },
     {
      "bscd": "021",
@@ -209,7 +237,8 @@
      "lat": 35.712521,
      "lon": 139.780756,
      "offset_min": 42,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Taito City Office (for Taito Hospital)"
     },
     {
      "bscd": "022",
@@ -218,7 +247,8 @@
      "lat": 35.715015,
      "lon": 139.782081,
      "offset_min": 43,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ueno Gakuen (for Taito Hospital)"
     },
     {
      "bscd": "023",
@@ -227,7 +257,8 @@
      "lat": 35.715254,
      "lon": 139.785194,
      "offset_min": 44,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Kita-Ueno 2-chome"
     },
     {
      "bscd": "024",
@@ -236,7 +267,8 @@
      "lat": 35.714774,
      "lon": 139.787624,
      "offset_min": 45,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Matsugaya"
     },
     {
      "bscd": "025",
@@ -245,7 +277,8 @@
      "lat": 35.716374,
      "lon": 139.788994,
      "offset_min": 46,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Lifelong Learning Center South"
     },
     {
      "bscd": "026",
@@ -254,7 +287,8 @@
      "lat": 35.718951,
      "lon": 139.789407,
      "offset_min": 53,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Lifelong Learning Center North (Kinryu Elementary School)"
     },
     {
      "bscd": "027",
@@ -263,7 +297,8 @@
      "lat": 35.721354,
      "lon": 139.790783,
      "offset_min": 55,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Senzoku 2-chome"
     },
     {
      "bscd": "028",
@@ -272,7 +307,8 @@
      "lat": 35.721224,
      "lon": 139.792413,
      "offset_min": 56,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Senzoku 3-chome"
     },
     {
      "bscd": "029",
@@ -281,7 +317,8 @@
      "lat": 35.722569,
      "lon": 139.792992,
      "offset_min": 59,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Taito Hospital"
     },
     {
      "bscd": "030",
@@ -290,7 +327,8 @@
      "lat": 35.721189,
      "lon": 139.787969,
      "offset_min": 62,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Taisho Elementary School-mae"
     },
     {
      "bscd": "031",
@@ -299,7 +337,8 @@
      "lat": 35.719834,
      "lon": 139.786084,
      "offset_min": 64,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Iriya District Center"
     },
     {
      "bscd": "032",
@@ -308,7 +347,8 @@
      "lat": 35.718344,
      "lon": 139.785744,
      "offset_min": 66,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Iriya South Park"
     },
     {
      "bscd": "033",
@@ -317,7 +357,8 @@
      "lat": 35.717634,
      "lon": 139.784294,
      "offset_min": 67,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Kita-Ueno"
     },
     {
      "bscd": "034",
@@ -326,7 +367,8 @@
      "lat": 35.715564,
      "lon": 139.782504,
      "offset_min": 69,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ueno Gakuen (for Okachimachi / JR Asakusabashi Sta. North)"
     },
     {
      "bscd": "035",
@@ -335,7 +377,8 @@
      "lat": 35.713756,
      "lon": 139.781355,
      "offset_min": 70,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Taito Public Health Center"
     },
     {
      "bscd": "036",
@@ -344,7 +387,8 @@
      "lat": 35.712474,
      "lon": 139.779655,
      "offset_min": 72,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Taito City Office (for Okachimachi / JR Asakusabashi Sta. North)"
     }
    ],
    "trips": [
@@ -22142,6 +22186,12 @@
     "legend": {
      "☆": "入谷駅入口止まり",
      "●": "台東病院止まり"
+    },
+    "name_en": "Kita Megurin (Negishi)",
+    "operator_en": "Hitachi Jidosha Kotsu",
+    "legend_en": {
+     "☆": "Terminates at Iriya Station Entrance",
+     "●": "Terminates at Taito Hospital"
     }
    },
    "stops": [
@@ -22152,7 +22202,8 @@
      "lat": 35.722569,
      "lon": 139.792992,
      "offset_min": 0,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Taito Hospital"
     },
     {
      "bscd": "002",
@@ -22161,7 +22212,8 @@
      "lat": 35.7248,
      "lon": 139.796996,
      "offset_min": 3,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Yoshiwara Omon"
     },
     {
      "bscd": "003",
@@ -22170,7 +22222,8 @@
      "lat": 35.726319,
      "lon": 139.795667,
      "offset_min": 4,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ryusen 3-chome"
     },
     {
      "bscd": "004",
@@ -22179,7 +22232,8 @@
      "lat": 35.728053,
      "lon": 139.794262,
      "offset_min": 5,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Minowa 2-chome"
     },
     {
      "bscd": "005",
@@ -22188,7 +22242,8 @@
      "lat": 35.729563,
      "lon": 139.792243,
      "offset_min": 7,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Minowa Station (Minowa Welfare Center)"
     },
     {
      "bscd": "006",
@@ -22197,7 +22252,8 @@
      "lat": 35.726162,
      "lon": 139.791029,
      "offset_min": 10,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ichiyo Memorial Museum Entrance (Ikiiki Terrace East)"
     },
     {
      "bscd": "007",
@@ -22206,7 +22262,8 @@
      "lat": 35.724693,
      "lon": 139.789733,
      "offset_min": 11,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ryusen 1-chome (Ikiiki Terrace Entrance)"
     },
     {
      "bscd": "008",
@@ -22215,7 +22272,8 @@
      "lat": 35.725034,
      "lon": 139.786494,
      "offset_min": 12,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Kanasugi Community Hall Shitaya Branch Entrance"
     },
     {
      "bscd": "009",
@@ -22224,7 +22282,8 @@
      "lat": 35.724594,
      "lon": 139.785444,
      "offset_min": 13,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Shitaya 3-chome"
     },
     {
      "bscd": "010",
@@ -22233,7 +22292,8 @@
      "lat": 35.722904,
      "lon": 139.783414,
      "offset_min": 14,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Kanasugi-dori Ave."
     },
     {
      "bscd": "011",
@@ -22242,7 +22302,8 @@
      "lat": 35.722344,
      "lon": 139.781994,
      "offset_min": 15,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Negishi 3-chome"
     },
     {
      "bscd": "012",
@@ -22251,7 +22312,8 @@
      "lat": 35.723644,
      "lon": 139.781844,
      "offset_min": 16,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Negishi-no-Sato Disaster Prevention Plaza"
     },
     {
      "bscd": "013",
@@ -22260,7 +22322,8 @@
      "lat": 35.725005,
      "lon": 139.777263,
      "offset_min": 19,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Calligraphy Museum"
     },
     {
      "bscd": "014",
@@ -22269,7 +22332,8 @@
      "lat": 35.722974,
      "lon": 139.778904,
      "offset_min": 22,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Uguisudani Station North"
     },
     {
      "bscd": "015",
@@ -22278,7 +22342,8 @@
      "lat": 35.721004,
      "lon": 139.781094,
      "offset_min": 24,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Uguisudani Station South"
     },
     {
      "bscd": "016",
@@ -22287,7 +22352,8 @@
      "lat": 35.721514,
      "lon": 139.782866,
      "offset_min": 26,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Iriya Station Entrance"
     },
     {
      "bscd": "017",
@@ -22296,7 +22362,8 @@
      "lat": 35.721224,
      "lon": 139.786693,
      "offset_min": 28,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Taisho Elementary School"
     },
     {
      "bscd": "018",
@@ -22305,7 +22372,8 @@
      "lat": 35.718951,
      "lon": 139.789407,
      "offset_min": 33,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Lifelong Learning Center North (Kinryu Elementary School)"
     },
     {
      "bscd": "019",
@@ -22314,7 +22382,8 @@
      "lat": 35.721354,
      "lon": 139.790783,
      "offset_min": 35,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Senzoku 2-chome"
     },
     {
      "bscd": "020",
@@ -22323,7 +22392,8 @@
      "lat": 35.721224,
      "lon": 139.792413,
      "offset_min": 36,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Senzoku 3-chome"
     }
    ],
    "trips": [
@@ -33315,6 +33385,11 @@
     "sat_eq_holiday": true,
     "legend": {
      "●": "清川一丁目止まり"
+    },
+    "name_en": "Kita Megurin (Asakusa)",
+    "operator_en": "Hitachi Jidosha Kotsu",
+    "legend_en": {
+     "●": "Terminates at Kiyokawa 1-chome"
     }
    },
    "stops": [
@@ -33325,7 +33400,8 @@
      "lat": 35.711445,
      "lon": 139.798193,
      "offset_min": 0,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Asakusa Station"
     },
     {
      "bscd": "002",
@@ -33334,7 +33410,8 @@
      "lat": 35.713615,
      "lon": 139.800373,
      "offset_min": 1,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Hanakawado"
     },
     {
      "bscd": "003",
@@ -33343,7 +33420,8 @@
      "lat": 35.716405,
      "lon": 139.802903,
      "offset_min": 2,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Sumida Park"
     },
     {
      "bscd": "004",
@@ -33352,7 +33430,8 @@
      "lat": 35.718505,
      "lon": 139.803983,
      "offset_min": 3,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Riverside Sports Center (Industrial Training Center)"
     },
     {
      "bscd": "005",
@@ -33361,7 +33440,8 @@
      "lat": 35.720505,
      "lon": 139.804243,
      "offset_min": 4,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Imado 1-chome"
     },
     {
      "bscd": "006",
@@ -33370,7 +33450,8 @@
      "lat": 35.722395,
      "lon": 139.804403,
      "offset_min": 5,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Imado 2-chome"
     },
     {
      "bscd": "007",
@@ -33379,7 +33460,8 @@
      "lat": 35.723626,
      "lon": 139.805994,
      "offset_min": 6,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Hashiba Senior Welfare Center West"
     },
     {
      "bscd": "008",
@@ -33388,7 +33470,8 @@
      "lat": 35.726123,
      "lon": 139.805806,
      "offset_min": 8,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Hashiba 1-chome"
     },
     {
      "bscd": "009",
@@ -33397,7 +33480,8 @@
      "lat": 35.726214,
      "lon": 139.802093,
      "offset_min": 10,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Kiyokawa 1-chome"
     },
     {
      "bscd": "010",
@@ -33406,7 +33490,8 @@
      "lat": 35.725704,
      "lon": 139.799902,
      "offset_min": 11,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Higashi-Asakusa 2-chome"
     },
     {
      "bscd": "011",
@@ -33415,7 +33500,8 @@
      "lat": 35.724713,
      "lon": 139.797896,
      "offset_min": 12,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Yoshiwara Omon"
     },
     {
      "bscd": "012",
@@ -33424,7 +33510,8 @@
      "lat": 35.726319,
      "lon": 139.795667,
      "offset_min": 13,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ryusen 3-chome"
     },
     {
      "bscd": "013",
@@ -33433,7 +33520,8 @@
      "lat": 35.728053,
      "lon": 139.794262,
      "offset_min": 14,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Minowa 2-chome"
     },
     {
      "bscd": "014",
@@ -33442,7 +33530,8 @@
      "lat": 35.729563,
      "lon": 139.792243,
      "offset_min": 16,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Minowa Station (Minowa Welfare Center)"
     },
     {
      "bscd": "015",
@@ -33451,7 +33540,8 @@
      "lat": 35.726162,
      "lon": 139.791029,
      "offset_min": 19,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ichiyo Memorial Museum Entrance (Ikiiki Terrace East)"
     },
     {
      "bscd": "016",
@@ -33460,7 +33550,8 @@
      "lat": 35.721224,
      "lon": 139.792413,
      "offset_min": 21,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Senzoku 3-chome"
     },
     {
      "bscd": "017",
@@ -33469,7 +33560,8 @@
      "lat": 35.722569,
      "lon": 139.792992,
      "offset_min": 26,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Taito Hospital"
     },
     {
      "bscd": "018",
@@ -33478,7 +33570,8 @@
      "lat": 35.720144,
      "lon": 139.793783,
      "offset_min": 28,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Senzoku Elementary School"
     },
     {
      "bscd": "019",
@@ -33487,7 +33580,8 @@
      "lat": 35.719674,
      "lon": 139.795903,
      "offset_min": 29,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Asakusa 5-chome"
     },
     {
      "bscd": "020",
@@ -33496,7 +33590,8 @@
      "lat": 35.719194,
      "lon": 139.797873,
      "offset_min": 30,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Asakusa Police Station"
     },
     {
      "bscd": "021",
@@ -33505,7 +33600,8 @@
      "lat": 35.717884,
      "lon": 139.797953,
      "offset_min": 31,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Asakusa 4-chome"
     },
     {
      "bscd": "022",
@@ -33514,7 +33610,8 @@
      "lat": 35.716064,
      "lon": 139.797703,
      "offset_min": 32,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Senso-ji Temple North"
     },
     {
      "bscd": "023",
@@ -33523,7 +33620,8 @@
      "lat": 35.714525,
      "lon": 139.798333,
      "offset_min": 34,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Nitenmon Gate"
     },
     {
      "bscd": "024",
@@ -33532,7 +33630,8 @@
      "lat": 35.712465,
      "lon": 139.797843,
      "offset_min": 35,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Asakusa Matsuya West"
     }
    ],
    "trips": [
@@ -52659,6 +52758,15 @@
      "●": "京成上野駅止まり",
      "※": "永寿総合病院東止まり",
      "": "上野公園・谷中経由"
+    },
+    "name_en": "Tozai Megurin",
+    "operator_en": "Hitachi Jidosha Kotsu",
+    "legend_en": {
+     "★": "via Uguisudani / Nippon Medical School Hospital",
+     "▽": "Terminates at Asakusa Station",
+     "●": "Terminates at Keisei Ueno Station",
+     "※": "Terminates at Eiju General Hospital East",
+     "": "via Ueno Park / Yanaka"
     }
    },
    "stops": [
@@ -52669,7 +52777,8 @@
      "lat": 35.712474,
      "lon": 139.779655,
      "offset_min": 0,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Taito City Office (for Yanaka / Sendagi)"
     },
     {
      "bscd": "002",
@@ -52678,7 +52787,8 @@
      "lat": 35.714497,
      "lon": 139.778481,
      "offset_min": 4,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ueno Station Iriya Exit (for Yanaka / Sendagi)"
     },
     {
      "bscd": "003",
@@ -52687,7 +52797,8 @@
      "lat": 35.714603,
      "lon": 139.776485,
      "offset_min": 9,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "JR Ueno Station Park Exit"
     },
     {
      "bscd": "004",
@@ -52696,7 +52807,8 @@
      "lat": 35.717082,
      "lon": 139.776192,
      "offset_min": 11,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Tokyo National Museum"
     },
     {
      "bscd": "005",
@@ -52705,7 +52817,8 @@
      "lat": 35.718362,
      "lon": 139.773627,
      "offset_min": 12,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Former Tokyo Music School Sogakudo Concert Hall"
     },
     {
      "bscd": "006",
@@ -52714,7 +52827,8 @@
      "lat": 35.720679,
      "lon": 139.774014,
      "offset_min": 14,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Kanei-ji Temple"
     },
     {
      "bscd": "007",
@@ -52723,7 +52837,8 @@
      "lat": 35.719814,
      "lon": 139.770929,
      "offset_min": 15,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ueno Sakuragi Hall"
     },
     {
      "bscd": "008",
@@ -52732,7 +52847,8 @@
      "lat": 35.720034,
      "lon": 139.769635,
      "offset_min": 16,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Yanaka Shimizucho Park"
     },
     {
      "bscd": "009",
@@ -52741,7 +52857,8 @@
      "lat": 35.721073,
      "lon": 139.770655,
      "offset_min": 18,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Former Yoshidaya Sake Shop (for Sendagi Station)"
     },
     {
      "bscd": "010",
@@ -52750,7 +52867,8 @@
      "lat": 35.719008,
      "lon": 139.780469,
      "offset_min": 7,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ueno Post Office"
     },
     {
      "bscd": "011",
@@ -52759,7 +52877,8 @@
      "lat": 35.720857,
      "lon": 139.780882,
      "offset_min": 10,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Shitaya 2-chome (Uguisudani Station South)"
     },
     {
      "bscd": "012",
@@ -52768,7 +52887,8 @@
      "lat": 35.722675,
      "lon": 139.774424,
      "offset_min": 14,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ueno Sakuragi"
     },
     {
      "bscd": "013",
@@ -52777,7 +52897,8 @@
      "lat": 35.721115,
      "lon": 139.771017,
      "offset_min": 15,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Yanaka (Former Yoshidaya Sake Shop)"
     },
     {
      "bscd": "014",
@@ -52786,7 +52907,8 @@
      "lat": 35.723013,
      "lon": 139.769815,
      "offset_min": 21,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Yanaka Cemetery Entrance (for Sendagi Station)"
     },
     {
      "bscd": "015",
@@ -52795,7 +52917,8 @@
      "lat": 35.723713,
      "lon": 139.767275,
      "offset_min": 22,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Top of Sansaki-zaka (for Sendagi Station)"
     },
     {
      "bscd": "016",
@@ -52804,7 +52927,8 @@
      "lat": 35.724433,
      "lon": 139.764795,
      "offset_min": 23,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Yanaka Nursing Home Entrance"
     },
     {
      "bscd": "017",
@@ -52813,7 +52937,8 @@
      "lat": 35.726573,
      "lon": 139.764505,
      "offset_min": 24,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Yanaka Ginza / Yomise-dori Ave."
     },
     {
      "bscd": "018",
@@ -52822,7 +52947,8 @@
      "lat": 35.725193,
      "lon": 139.763185,
      "offset_min": 27,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Sendagi Station"
     },
     {
      "bscd": "019",
@@ -52831,7 +52957,8 @@
      "lat": 35.723999,
      "lon": 139.76603,
      "offset_min": 28,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Yanaka Elementary School"
     },
     {
      "bscd": "020",
@@ -52840,7 +52967,8 @@
      "lat": 35.723732,
      "lon": 139.767667,
      "offset_min": 29,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Top of Sansaki-zaka (for Ueno / Asakusa)"
     },
     {
      "bscd": "021",
@@ -52849,7 +52977,8 @@
      "lat": 35.72334,
      "lon": 139.769663,
      "offset_min": 31,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Yanaka Cemetery Entrance (for Ueno / Asakusa)"
     },
     {
      "bscd": "022",
@@ -52858,7 +52987,8 @@
      "lat": 35.720901,
      "lon": 139.770306,
      "offset_min": 33,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Former Yoshidaya Sake Shop (for Ueno / Asakusa)"
     },
     {
      "bscd": "023",
@@ -52867,7 +52997,8 @@
      "lat": 35.72091,
      "lon": 139.76231,
      "offset_min": 29,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Nippon Medical School Hospital"
     },
     {
      "bscd": "024",
@@ -52876,7 +53007,8 @@
      "lat": 35.718158,
      "lon": 139.765488,
      "offset_min": 31,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Nezu Station"
     },
     {
      "bscd": "025",
@@ -52885,7 +53017,8 @@
      "lat": 35.719913,
      "lon": 139.768235,
      "offset_min": 32,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Top of Zenkoji-zaka"
     },
     {
      "bscd": "026",
@@ -52894,7 +53027,8 @@
      "lat": 35.719847,
      "lon": 139.769662,
      "offset_min": 34,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Top of Sandan-zaka"
     },
     {
      "bscd": "027",
@@ -52903,7 +53037,8 @@
      "lat": 35.718464,
      "lon": 139.768685,
      "offset_min": 38,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ikenohata 4-chome"
     },
     {
      "bscd": "028",
@@ -52912,7 +53047,8 @@
      "lat": 35.716054,
      "lon": 139.769795,
      "offset_min": 39,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ikenohata 3-chome"
     },
     {
      "bscd": "029",
@@ -52921,7 +53057,8 @@
      "lat": 35.71399,
      "lon": 139.768113,
      "offset_min": 41,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ueno Zoo Ikenohata Gate"
     },
     {
      "bscd": "030",
@@ -52930,7 +53067,8 @@
      "lat": 35.709492,
      "lon": 139.770647,
      "offset_min": 43,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Suijo Music Hall"
     },
     {
      "bscd": "031",
@@ -52939,7 +53077,8 @@
      "lat": 35.710994,
      "lon": 139.773975,
      "offset_min": 46,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Keisei Ueno Station / Ueno Park"
     },
     {
      "bscd": "032",
@@ -52948,7 +53087,8 @@
      "lat": 35.712474,
      "lon": 139.779655,
      "offset_min": 51,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Taito City Office (for Asakusa)"
     },
     {
      "bscd": "033",
@@ -52957,7 +53097,8 @@
      "lat": 35.714538,
      "lon": 139.778532,
      "offset_min": 55,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Ueno Station Iriya Exit (for Asakusa)"
     },
     {
      "bscd": "034",
@@ -52966,7 +53107,8 @@
      "lat": 35.715254,
      "lon": 139.785194,
      "offset_min": 59,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Kita-Ueno 2-chome"
     },
     {
      "bscd": "035",
@@ -52975,7 +53117,8 @@
      "lat": 35.714774,
      "lon": 139.787624,
      "offset_min": 60,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Matsugaya"
     },
     {
      "bscd": "036",
@@ -52984,7 +53127,8 @@
      "lat": 35.714035,
      "lon": 139.791424,
      "offset_min": 62,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Nishi-Asakusa 3-chome"
     },
     {
      "bscd": "037",
@@ -52993,7 +53137,8 @@
      "lat": 35.71295,
      "lon": 139.792389,
      "offset_min": 64,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Tsukuba Express Asakusa Station"
     },
     {
      "bscd": "038",
@@ -53002,7 +53147,8 @@
      "lat": 35.711225,
      "lon": 139.794334,
      "offset_min": 66,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Kaminarimon-dori Ave."
     },
     {
      "bscd": "039",
@@ -53011,7 +53157,8 @@
      "lat": 35.711445,
      "lon": 139.798193,
      "offset_min": 71,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Asakusa Station"
     },
     {
      "bscd": "040",
@@ -53020,7 +53167,8 @@
      "lat": 35.710239,
      "lon": 139.796317,
      "offset_min": 78,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Kaminarimon Gate"
     },
     {
      "bscd": "041",
@@ -53029,7 +53177,8 @@
      "lat": 35.708935,
      "lon": 139.794934,
      "offset_min": 84,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Toei Asakusa Station"
     },
     {
      "bscd": "042",
@@ -53038,7 +53187,8 @@
      "lat": 35.707185,
      "lon": 139.793674,
      "offset_min": 85,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Asakusa Fire Station"
     },
     {
      "bscd": "043",
@@ -53047,7 +53197,8 @@
      "lat": 35.707355,
      "lon": 139.788994,
      "offset_min": 87,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Nanbu Residents' Office"
     },
     {
      "bscd": "044",
@@ -53056,7 +53207,8 @@
      "lat": 35.706117,
      "lon": 139.784963,
      "offset_min": 90,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Misuji 2-chome (Taito Designers Village)"
     },
     {
      "bscd": "045",
@@ -53065,7 +53217,8 @@
      "lat": 35.703771,
      "lon": 139.781564,
      "offset_min": 92,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Kojima Social Education Hall"
     },
     {
      "bscd": "046",
@@ -53074,7 +53227,8 @@
      "lat": 35.7073,
      "lon": 139.781893,
      "offset_min": 94,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Shin-Okachimachi Station"
     },
     {
      "bscd": "047",
@@ -53083,7 +53237,8 @@
      "lat": 35.709695,
      "lon": 139.780265,
      "offset_min": 96,
-     "terminal_only": false
+     "terminal_only": false,
+     "name_en": "Eiju General Hospital East"
     }
    ],
    "trips": [
@@ -76211,7 +76366,15 @@
      "草": "浅草橋地区センター止まり"
     },
     "source": "京成バス公式時刻表（NAVITIME提供）転記＋国土数値情報P11座標",
-    "pole_no_note": "ポール番号は京成バスのお知らせ（雷門通り17・田原町駅18・浅草雷門16-2）と路線順序からの推定"
+    "pole_no_note": "ポール番号は京成バスのお知らせ（雷門通り17・田原町駅18・浅草雷門16-2）と路線順序からの推定",
+    "name_en": "Gururi Megurin",
+    "operator_en": "Keisei Bus Tokyo",
+    "legend_en": {
+     "上": "Terminates at Ueno Station Iriya Exit",
+     "橋": "Terminates at Hashiba 2-chome",
+     "浅": "Terminates at Asakusa Station",
+     "草": "Terminates at Asakusabashi District Center"
+    }
    },
    "stops": [
     {
@@ -76222,7 +76385,8 @@
      "lon": 139.80851168911795,
      "offset_min": 0,
      "terminal_only": false,
-     "order": 1
+     "order": 1,
+     "name_en": "Hashiba 2-chome Apartments"
     },
     {
      "bscd": "",
@@ -76232,7 +76396,8 @@
      "lon": 139.80784172735105,
      "offset_min": 1,
      "terminal_only": false,
-     "order": 2
+     "order": 2,
+     "name_en": "Hashiba 1-chome"
     },
     {
      "bscd": "",
@@ -76242,7 +76407,8 @@
      "lon": 139.807996,
      "offset_min": 2,
      "terminal_only": false,
-     "order": 3
+     "order": 3,
+     "name_en": "Asakusa Hospital"
     },
     {
      "bscd": "",
@@ -76252,7 +76418,8 @@
      "lon": 139.8058296922256,
      "offset_min": 4,
      "terminal_only": false,
-     "order": 4
+     "order": 4,
+     "name_en": "Sakurabashi Junior High School"
     },
     {
      "bscd": "",
@@ -76262,7 +76429,8 @@
      "lon": 139.80391981805255,
      "offset_min": 5,
      "terminal_only": false,
-     "order": 5
+     "order": 5,
+     "name_en": "Riverside Sports Center"
     },
     {
      "bscd": "",
@@ -76272,7 +76440,8 @@
      "lon": 139.80083853470023,
      "offset_min": 9,
      "terminal_only": false,
-     "order": 6
+     "order": 6,
+     "name_en": "Hanakawado"
     },
     {
      "bscd": "",
@@ -76282,7 +76451,8 @@
      "lon": 139.7982842088255,
      "offset_min": 11,
      "terminal_only": false,
-     "order": 7
+     "order": 7,
+     "name_en": "Asakusa Station"
     },
     {
      "bscd": "",
@@ -76292,7 +76462,8 @@
      "lon": 139.79631954682617,
      "offset_min": 13,
      "terminal_only": false,
-     "order": 8
+     "order": 8,
+     "name_en": "Asakusa Kaminarimon"
     },
     {
      "bscd": "",
@@ -76302,7 +76473,8 @@
      "lon": 139.7940119282577,
      "offset_min": 14,
      "terminal_only": false,
-     "order": 9
+     "order": 9,
+     "name_en": "Kaminarimon-dori Ave."
     },
     {
      "bscd": "",
@@ -76312,7 +76484,8 @@
      "lon": 139.79119486907996,
      "offset_min": 19,
      "terminal_only": false,
-     "order": 10
+     "order": 10,
+     "name_en": "Tawaramachi Station"
     },
     {
      "bscd": "",
@@ -76322,7 +76495,8 @@
      "lon": 139.79011549129936,
      "offset_min": 21,
      "terminal_only": false,
-     "order": 11
+     "order": 11,
+     "name_en": "Kotobuki 3-chome"
     },
     {
      "bscd": "",
@@ -76332,7 +76506,8 @@
      "lon": 139.79077402040375,
      "offset_min": 22,
      "terminal_only": false,
-     "order": 12
+     "order": 12,
+     "name_en": "Oedo Line Kuramae Station"
     },
     {
      "bscd": "",
@@ -76342,7 +76517,8 @@
      "lon": 139.78800217836633,
      "offset_min": 24,
      "terminal_only": false,
-     "order": 13
+     "order": 13,
+     "name_en": "Misuji Children's Park"
     },
     {
      "bscd": "",
@@ -76352,7 +76528,8 @@
      "lon": 139.78796820618342,
      "offset_min": 25,
      "terminal_only": false,
-     "order": 14
+     "order": 14,
+     "name_en": "Himawari Environment Center Entrance"
     },
     {
      "bscd": "",
@@ -76362,7 +76539,8 @@
      "lon": 139.7857747645848,
      "offset_min": 27,
      "terminal_only": false,
-     "order": 15
+     "order": 15,
+     "name_en": "Torigoe Shrine"
     },
     {
      "bscd": "",
@@ -76372,7 +76550,8 @@
      "lon": 139.78316391626552,
      "offset_min": 30,
      "terminal_only": false,
-     "order": 16
+     "order": 16,
+     "name_en": "Asakusabashi District Center"
     },
     {
      "bscd": "",
@@ -76382,7 +76561,8 @@
      "lon": 139.77909396454493,
      "offset_min": 34,
      "terminal_only": false,
-     "order": 17
+     "order": 17,
+     "name_en": "Mitsui Memorial Hospital"
     },
     {
      "bscd": "",
@@ -76392,7 +76572,8 @@
      "lon": 139.77706006505284,
      "offset_min": 36,
      "terminal_only": false,
-     "order": 18
+     "order": 18,
+     "name_en": "Tokyo Legal Affairs Bureau Taito Branch"
     },
     {
      "bscd": "",
@@ -76402,7 +76583,8 @@
      "lon": 139.78111596027202,
      "offset_min": 39,
      "terminal_only": false,
-     "order": 19
+     "order": 19,
+     "name_en": "Taito 2-chome"
     },
     {
      "bscd": "",
@@ -76412,7 +76594,8 @@
      "lon": 139.78199090163048,
      "offset_min": 42,
      "terminal_only": false,
-     "order": 20
+     "order": 20,
+     "name_en": "Shin-Okachimachi Station"
     },
     {
      "bscd": "",
@@ -76422,7 +76605,8 @@
      "lon": 139.7803433148102,
      "offset_min": 43,
      "terminal_only": false,
-     "order": 21
+     "order": 21,
+     "name_en": "Eiju General Hospital East"
     },
     {
      "bscd": "",
@@ -76432,7 +76616,8 @@
      "lon": 139.7807406464913,
      "offset_min": 44,
      "terminal_only": false,
-     "order": 22
+     "order": 22,
+     "name_en": "Taito City Office"
     },
     {
      "bscd": "",
@@ -76442,7 +76627,8 @@
      "lon": 139.77852539783208,
      "offset_min": 49,
      "terminal_only": false,
-     "order": 23
+     "order": 23,
+     "name_en": "Ueno Station Iriya Exit"
     },
     {
      "bscd": "",
@@ -76452,7 +76638,8 @@
      "lon": 139.78064892494157,
      "offset_min": 52,
      "terminal_only": false,
-     "order": 24
+     "order": 24,
+     "name_en": "Ueno Post Office"
     },
     {
      "bscd": "",
@@ -76462,7 +76649,8 @@
      "lon": 139.78261511305368,
      "offset_min": 53,
      "terminal_only": false,
-     "order": 25
+     "order": 25,
+     "name_en": "Negishi 3-chome"
     },
     {
      "bscd": "",
@@ -76472,7 +76660,8 @@
      "lon": 139.78625050861407,
      "offset_min": 55,
      "terminal_only": false,
-     "order": 26
+     "order": 26,
+     "name_en": "Shitaya 3-chome"
     },
     {
      "bscd": "",
@@ -76482,7 +76671,8 @@
      "lon": 139.79083006406964,
      "offset_min": 59,
      "terminal_only": false,
-     "order": 27
+     "order": 27,
+     "name_en": "Ichiyo Memorial Museum"
     },
     {
      "bscd": "",
@@ -76492,7 +76682,8 @@
      "lon": 139.7921936842537,
      "offset_min": 66,
      "terminal_only": false,
-     "order": 28
+     "order": 28,
+     "name_en": "Minowa Station"
     },
     {
      "bscd": "",
@@ -76502,7 +76693,8 @@
      "lon": 139.79355701341186,
      "offset_min": 68,
      "terminal_only": false,
-     "order": 29
+     "order": 29,
+     "name_en": "Minowa 2-chome"
     },
     {
      "bscd": "",
@@ -76512,7 +76704,8 @@
      "lon": 139.79728304407442,
      "offset_min": 70,
      "terminal_only": false,
-     "order": 30
+     "order": 30,
+     "name_en": "Yoshiwara Omon"
     },
     {
      "bscd": "",
@@ -76522,7 +76715,8 @@
      "lon": 139.8019544811735,
      "offset_min": 73,
      "terminal_only": false,
-     "order": 31
+     "order": 31,
+     "name_en": "Kiyokawa 1-chome"
     },
     {
      "bscd": "",
@@ -76532,7 +76726,8 @@
      "lon": 139.8051776473537,
      "offset_min": 78,
      "terminal_only": false,
-     "order": 32
+     "order": 32,
+     "name_en": "Kiyokawa Sanitation Depot"
     },
     {
      "bscd": "",
@@ -76542,7 +76737,8 @@
      "lon": 139.80697762251512,
      "offset_min": 79,
      "terminal_only": false,
-     "order": 33
+     "order": 33,
+     "name_en": "Hashiba 2-chome"
     }
    ],
    "trips": [
@@ -92498,7 +92694,8 @@
      "route": "minami",
      "stop": "台東病院"
     }
-   ]
+   ],
+   "name_en": "Taito Hospital"
   },
   {
    "name": "台東区役所",
@@ -92524,7 +92721,8 @@
      "route": "gururi",
      "stop": "台東区役所"
     }
-   ]
+   ],
+   "name_en": "Taito City Office"
   },
   {
    "name": "浅草駅",
@@ -92542,7 +92740,8 @@
      "route": "gururi",
      "stop": "浅草駅"
     }
-   ]
+   ],
+   "name_en": "Asakusa Station"
   },
   {
    "name": "一葉記念館入口",
@@ -92556,7 +92755,8 @@
      "route": "kita_negishi",
      "stop": "一葉記念館入口（いきいきてらす東）"
     }
-   ]
+   ],
+   "name_en": "Ichiyo Memorial Museum Entrance"
   },
   {
    "name": "松が谷",
@@ -92570,7 +92770,8 @@
      "route": "tozai",
      "stop": "松が谷"
     }
-   ]
+   ],
+   "name_en": "Matsugaya"
   },
   {
    "name": "鶯谷駅南・下谷二丁目",
@@ -92584,7 +92785,8 @@
      "route": "tozai",
      "stop": "下谷二丁目（鶯谷駅南）"
     }
-   ]
+   ],
+   "name_en": "Uguisudani Station South / Shitaya 2-chome"
   }
  ]
 }

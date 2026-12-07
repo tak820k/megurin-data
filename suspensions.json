@@ -1,6 +1,6 @@
 {
  "format_version": 1,
- "version": "2026-12-09",
+ "version": "2026-12-10",
  "suspensions": [
   {
    "id": "sus_20261208_eiju",
@@ -10,6 +10,7 @@
    "start_date": "2026-12-08",
    "end_date": "2026-12-09",
    "message": "12月8日・9日は、沿道工事のため南めぐりん「永寿総合病院」に停車しません。",
+   "message_en": "On December 8 and 9, Minami Megurin buses do not stop at Eiju General Hospital because of roadside construction work.",
    "source_url": "https://www.city.taito.lg.jp/kenchiku/kotsu/megurin/ukai/20261101ukai.html"
   },
   {
@@ -20,6 +21,7 @@
    "start_date": "2026-10-13",
    "end_date": "2027-03-31",
    "message": "菊水通りの工事のため、2026年10月13日から2027年3月末まで、南めぐりん「浅草菊水通り」「西浅草」に停車しません。「浅草菊水通り」始発の便は「菊屋橋」始発に変わります。",
+   "message_en": "Because of construction work on Kikusui-dori Avenue, from 13 October 2026 until the end of March 2027, Minami Megurin buses do not stop at Asakusa Kikusui-dori Ave. or Nishi-Asakusa. Buses that used to start from Asakusa Kikusui-dori Ave. now start from Kikuyabashi.",
    "source_url": "https://www.city.taito.lg.jp/kenchiku/kotsu/megurin/ukai/2026kikusui-doriukai.html"
   },
   {
@@ -30,6 +32,7 @@
    "start_date": "2026-10-13",
    "end_date": "2027-03-31",
    "message": "菊水通りの工事のため、2026年10月13日から2027年3月末まで、南めぐりん「浅草菊水通り」「西浅草」に停車しません。「浅草菊水通り」始発の便は「菊屋橋」始発に変わります。",
+   "message_en": "Because of construction work on Kikusui-dori Avenue, from 13 October 2026 until the end of March 2027, Minami Megurin buses do not stop at Asakusa Kikusui-dori Ave. or Nishi-Asakusa. Buses that used to start from Asakusa Kikusui-dori Ave. now start from Kikuyabashi.",
    "source_url": "https://www.city.taito.lg.jp/kenchiku/kotsu/megurin/ukai/2026kikusui-doriukai.html"
   }
  ]
