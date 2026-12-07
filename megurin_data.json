@@ -1,6 +1,6 @@
 {
  "format_version": 1,
- "version": "2026-12-10",
+ "version": "2026-12-11",
  "fare": {
   "adult": 100,
   "child": 100,
@@ -52918,7 +52918,7 @@
      "lon": 139.767275,
      "offset_min": 22,
      "terminal_only": false,
-     "name_en": "Top of Sansaki-zaka (for Sendagi Station)"
+     "name_en": "Sansaki-zaka-ue (for Sendagi Station)"
     },
     {
      "bscd": "016",
@@ -52968,7 +52968,7 @@
      "lon": 139.767667,
      "offset_min": 29,
      "terminal_only": false,
-     "name_en": "Top of Sansaki-zaka (for Ueno / Asakusa)"
+     "name_en": "Sansaki-zaka-ue (for Ueno / Asakusa)"
     },
     {
      "bscd": "021",
@@ -52998,7 +52998,7 @@
      "lon": 139.76231,
      "offset_min": 29,
      "terminal_only": false,
-     "name_en": "Nippon Medical School Hospital"
+     "name_en": "Nippon Medical School Hospital-shita"
     },
     {
      "bscd": "024",
@@ -53018,7 +53018,7 @@
      "lon": 139.768235,
      "offset_min": 32,
      "terminal_only": false,
-     "name_en": "Top of Zenkoji-zaka"
+     "name_en": "Zenkoji-zaka-ue"
     },
     {
      "bscd": "026",
@@ -53028,7 +53028,7 @@
      "lon": 139.769662,
      "offset_min": 34,
      "terminal_only": false,
-     "name_en": "Top of Sandan-zaka"
+     "name_en": "Sandan-zaka-ue"
     },
     {
      "bscd": "027",
